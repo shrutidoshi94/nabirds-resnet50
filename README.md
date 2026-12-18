@@ -1,4 +1,4 @@
-# How well can a model identify birds from photos?
+# NABirds Classification with ResNet-50
 
 This is a **fine-grained image classification** project. I used **NABirds**, a dataset from the Cornell Lab of Ornithology, to identify birds across **555 categories**, including labels that distinguish sex or plumage. Each image was cropped around the bird using the dataset's annotations.
 
