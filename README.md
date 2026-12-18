@@ -4,7 +4,7 @@ This is a **fine-grained image classification** project. I used **NABirds**, a d
 
 I used **transfer learning** by starting with ResNet-50 pretrained on ImageNet, then **fine-tuned** selected parts of the model on the bird photos. Updating two late feature blocks plus the final classifier gave the best result. On 24,633 test images, it reached **80.29% top-1 accuracy** (the first guess was correct) and **96.40% top-5 accuracy** (the correct answer was among its first five guesses).
 
-<img src="assets/demo/pixel-bird.gif" width="100%" alt="Pixel-art bird flying across the page">
+<img src="assets/demo/flying-bird-transparent.gif" width="100%" alt="Pixel-art bird flying across the page">
 
 ## What I built
 
