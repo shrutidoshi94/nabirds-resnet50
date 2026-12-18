@@ -1,0 +1,6 @@
+{
+  "epochs": 8,
+  "best_epoch": 8,
+  "best_val_top1": 0.5069,
+  "precision": "As printed in the run log"
+}
