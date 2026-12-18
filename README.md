@@ -19,7 +19,7 @@ The 30-epoch **last-stage** and **last-two-stage matched** runs used the same se
 
 Both matched runs used **21,536 training images** to update the model, **2,393 validation images** to select the best checkpoint (saved model weights), and **24,633 official test images** to measure final accuracy. The notebooks show **learning curves** for training and validation. In both runs, validation accuracy leveled off below accuracy on a clean sample of training images. That difference is the **generalization gap**. The curves alone cannot rule out overfitting or underfitting.
 
-**Grad-CAM** heatmaps show which regions of a cropped photo supported a prediction. The notebooks show examples from the easiest and hardest categories where checkpoint or heatmap evidence is available. A separate evaluation of both saved 30-epoch checkpoints reproduced their reported top-1 and top-5 accuracy exactly. [Verification job (private Kaggle output)](https://www.kaggle.com/code/shrutidoshi94/nabirds-checkpoint-analysis/output)
+**Grad-CAM** heatmaps show which regions of a cropped photo supported a prediction. Each notebook shows examples from the easiest and hardest categories. The [exported figures](assets/) include the learning curves and Grad-CAM grids for all four experiments. The classifier-only heatmaps come from a fresh run of the original eight-epoch recipe; the table retains the archived baseline result. A separate evaluation of both saved 30-epoch checkpoints reproduced their reported top-1 and top-5 accuracy exactly. [Verification job (private Kaggle output)](https://www.kaggle.com/code/shrutidoshi94/nabirds-checkpoint-analysis/output)
 
 <details>
 <summary>Reproduce training</summary>
