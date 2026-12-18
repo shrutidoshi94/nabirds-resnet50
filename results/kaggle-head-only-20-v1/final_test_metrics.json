@@ -1,0 +1,12 @@
+{
+  "loss": 3.2826910548739963,
+  "top1": 0.5217797263833069,
+  "top5": 0.8133398286850972,
+  "images": 24633,
+  "best_val_top1": 0.552444630171333,
+  "best_epoch": 20,
+  "num_epochs_ran": 20,
+  "stopped_early": false,
+  "smoke": false,
+  "full_test_split": true
+}

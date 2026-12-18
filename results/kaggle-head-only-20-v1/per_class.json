@@ -1,0 +1,3332 @@
+[
+  {
+    "index": 89,
+    "name": "Black Tern",
+    "correct": 0,
+    "total": 35
+  },
+  {
+    "index": 469,
+    "name": "Least Flycatcher",
+    "correct": 0,
+    "total": 60
+  },
+  {
+    "index": 487,
+    "name": "Cassin's Vireo",
+    "correct": 0,
+    "total": 36
+  },
+  {
+    "index": 396,
+    "name": "Northern Mockingbird",
+    "correct": 1,
+    "total": 60
+  },
+  {
+    "index": 423,
+    "name": "Prairie Warbler",
+    "correct": 1,
+    "total": 60
+  },
+  {
+    "index": 83,
+    "name": "Herring Gull (Adult)",
+    "correct": 1,
+    "total": 57
+  },
+  {
+    "index": 261,
+    "name": "Red-shouldered Hawk (Immature)",
+    "correct": 1,
+    "total": 38
+  },
+  {
+    "index": 208,
+    "name": "Western Gull (Immature)",
+    "correct": 1,
+    "total": 26
+  },
+  {
+    "index": 552,
+    "name": "Orchard Oriole (Female/Juvenile)",
+    "correct": 1,
+    "total": 26
+  },
+  {
+    "index": 209,
+    "name": "California Gull (Immature)",
+    "correct": 1,
+    "total": 25
+  },
+  {
+    "index": 210,
+    "name": "Herring Gull (Immature)",
+    "correct": 2,
+    "total": 44
+  },
+  {
+    "index": 527,
+    "name": "Lazuli Bunting (Female/juvenile)",
+    "correct": 1,
+    "total": 22
+  },
+  {
+    "index": 41,
+    "name": "Great Cormorant (Adult)",
+    "correct": 2,
+    "total": 40
+  },
+  {
+    "index": 410,
+    "name": "Tennessee Warbler",
+    "correct": 3,
+    "total": 60
+  },
+  {
+    "index": 427,
+    "name": "Black-throated Green Warbler",
+    "correct": 3,
+    "total": 60
+  },
+  {
+    "index": 439,
+    "name": "Clay-colored Sparrow",
+    "correct": 3,
+    "total": 60
+  },
+  {
+    "index": 207,
+    "name": "Ring-billed Gull (Immature)",
+    "correct": 2,
+    "total": 36
+  },
+  {
+    "index": 536,
+    "name": "Bullock's Oriole (Female/Immature male)",
+    "correct": 2,
+    "total": 36
+  },
+  {
+    "index": 550,
+    "name": "Fox Sparrow (Thick-billed/Slate-colored)",
+    "correct": 1,
+    "total": 16
+  },
+  {
+    "index": 484,
+    "name": "Bell's Vireo",
+    "correct": 2,
+    "total": 29
+  },
+  {
+    "index": 282,
+    "name": "Allen's Hummingbird (Female, immature)",
+    "correct": 3,
+    "total": 41
+  },
+  {
+    "index": 486,
+    "name": "Plumbeous Vireo",
+    "correct": 3,
+    "total": 41
+  },
+  {
+    "index": 244,
+    "name": "Pacific Loon (Nonbreeding/juvenile)",
+    "correct": 2,
+    "total": 27
+  },
+  {
+    "index": 528,
+    "name": "Indigo Bunting (Female/juvenile)",
+    "correct": 3,
+    "total": 39
+  },
+  {
+    "index": 115,
+    "name": "Neotropic Cormorant",
+    "correct": 3,
+    "total": 38
+  },
+  {
+    "index": 91,
+    "name": "Forster's Tern",
+    "correct": 5,
+    "total": 60
+  },
+  {
+    "index": 279,
+    "name": "Calliope Hummingbird (Female, immature)",
+    "correct": 4,
+    "total": 48
+  },
+  {
+    "index": 288,
+    "name": "Swainson's Hawk (Immature)",
+    "correct": 2,
+    "total": 24
+  },
+  {
+    "index": 417,
+    "name": "Northern Parula",
+    "correct": 5,
+    "total": 60
+  },
+  {
+    "index": 422,
+    "name": "Yellow-throated Warbler",
+    "correct": 5,
+    "total": 60
+  },
+  {
+    "index": 455,
+    "name": "Rusty Blackbird",
+    "correct": 4,
+    "total": 48
+  },
+  {
+    "index": 276,
+    "name": "Black-chinned Hummingbird (Female, immature)",
+    "correct": 5,
+    "total": 59
+  },
+  {
+    "index": 50,
+    "name": "Cooper's Hawk (Adult)",
+    "correct": 5,
+    "total": 57
+  },
+  {
+    "index": 515,
+    "name": "White-throated Sparrow (Tan-striped/immature)",
+    "correct": 4,
+    "total": 45
+  },
+  {
+    "index": 274,
+    "name": "Broad-billed Hummingbird (Female, immature)",
+    "correct": 2,
+    "total": 22
+  },
+  {
+    "index": 414,
+    "name": "Mourning Warbler",
+    "correct": 5,
+    "total": 52
+  },
+  {
+    "index": 263,
+    "name": "Rough-legged Hawk (Light morph)",
+    "correct": 4,
+    "total": 40
+  },
+  {
+    "index": 457,
+    "name": "Boat-tailed Grackle",
+    "correct": 6,
+    "total": 60
+  },
+  {
+    "index": 421,
+    "name": "Pine Warbler",
+    "correct": 5,
+    "total": 48
+  },
+  {
+    "index": 435,
+    "name": "Canyon Towhee",
+    "correct": 5,
+    "total": 46
+  },
+  {
+    "index": 205,
+    "name": "Laughing Gull (Nonbreeding/Immature)",
+    "correct": 5,
+    "total": 45
+  },
+  {
+    "index": 345,
+    "name": "Chihuahuan Raven",
+    "correct": 3,
+    "total": 27
+  },
+  {
+    "index": 351,
+    "name": "Bank Swallow",
+    "correct": 3,
+    "total": 27
+  },
+  {
+    "index": 535,
+    "name": "Hooded Oriole (Female/Immature male)",
+    "correct": 4,
+    "total": 35
+  },
+  {
+    "index": 512,
+    "name": "Blackpoll Warbler (Female/juvenile)",
+    "correct": 7,
+    "total": 60
+  },
+  {
+    "index": 522,
+    "name": "Western Tanager (Female/Nonbreeding Male)",
+    "correct": 4,
+    "total": 33
+  },
+  {
+    "index": 501,
+    "name": "American Crow",
+    "correct": 7,
+    "total": 57
+  },
+  {
+    "index": 53,
+    "name": "Rough-legged Hawk (Dark morph)",
+    "correct": 3,
+    "total": 24
+  },
+  {
+    "index": 489,
+    "name": "Hutton's Vireo",
+    "correct": 5,
+    "total": 39
+  },
+  {
+    "index": 90,
+    "name": "Common Tern",
+    "correct": 8,
+    "total": 60
+  },
+  {
+    "index": 224,
+    "name": "Green-winged Teal  (Female/juvenile)",
+    "correct": 4,
+    "total": 30
+  },
+  {
+    "index": 392,
+    "name": "Hermit Thrush",
+    "correct": 8,
+    "total": 60
+  },
+  {
+    "index": 412,
+    "name": "Nashville Warbler",
+    "correct": 8,
+    "total": 60
+  },
+  {
+    "index": 488,
+    "name": "Blue-headed Vireo",
+    "correct": 7,
+    "total": 52
+  },
+  {
+    "index": 134,
+    "name": "Mississippi Kite",
+    "correct": 7,
+    "total": 50
+  },
+  {
+    "index": 477,
+    "name": "Cassin's Kingbird",
+    "correct": 5,
+    "total": 35
+  },
+  {
+    "index": 22,
+    "name": "White-winged Scoter (Male)",
+    "correct": 4,
+    "total": 27
+  },
+  {
+    "index": 75,
+    "name": "Black Guillemot (Breeding)",
+    "correct": 3,
+    "total": 20
+  },
+  {
+    "index": 221,
+    "name": "Cinnamon Teal (Female/juvenile)",
+    "correct": 3,
+    "total": 20
+  },
+  {
+    "index": 517,
+    "name": "White-crowned Sparrow (Immature)",
+    "correct": 9,
+    "total": 60
+  },
+  {
+    "index": 364,
+    "name": "Black-crested Titmouse",
+    "correct": 5,
+    "total": 33
+  },
+  {
+    "index": 514,
+    "name": "Lark Bunting (Female/Nonbreeding male)",
+    "correct": 5,
+    "total": 32
+  },
+  {
+    "index": 547,
+    "name": "House Sparrow (Female/Juvenile)",
+    "correct": 9,
+    "total": 57
+  },
+  {
+    "index": 326,
+    "name": "Brewer's Blackbird (Female/Juvenile)",
+    "correct": 5,
+    "total": 31
+  },
+  {
+    "index": 349,
+    "name": "Violet-green Swallow",
+    "correct": 6,
+    "total": 37
+  },
+  {
+    "index": 361,
+    "name": "Oak Titmouse",
+    "correct": 6,
+    "total": 37
+  },
+  {
+    "index": 228,
+    "name": "Greater Scaup (Female/Eclipse male)",
+    "correct": 5,
+    "total": 30
+  },
+  {
+    "index": 458,
+    "name": "Great-tailed Grackle",
+    "correct": 10,
+    "total": 60
+  },
+  {
+    "index": 82,
+    "name": "California Gull (Adult)",
+    "correct": 7,
+    "total": 41
+  },
+  {
+    "index": 510,
+    "name": "Bay-breasted Warbler (Female, Nonbreeding male, Immature)",
+    "correct": 5,
+    "total": 29
+  },
+  {
+    "index": 131,
+    "name": "Osprey",
+    "correct": 9,
+    "total": 52
+  },
+  {
+    "index": 520,
+    "name": "Chipping Sparrow (Immature/nonbreeding adult)",
+    "correct": 8,
+    "total": 46
+  },
+  {
+    "index": 346,
+    "name": "Common Raven",
+    "correct": 10,
+    "total": 57
+  },
+  {
+    "index": 542,
+    "name": "Red Crossbill (Female/juvenile)",
+    "correct": 6,
+    "total": 34
+  },
+  {
+    "index": 521,
+    "name": "Scarlet Tanager (Female/Nonbreeding Male)",
+    "correct": 5,
+    "total": 28
+  },
+  {
+    "index": 508,
+    "name": "American Redstart (Female/juvenile)",
+    "correct": 11,
+    "total": 59
+  },
+  {
+    "index": 389,
+    "name": "Townsend's Solitaire",
+    "correct": 7,
+    "total": 37
+  },
+  {
+    "index": 139,
+    "name": "Merlin",
+    "correct": 11,
+    "total": 58
+  },
+  {
+    "index": 350,
+    "name": "Northern Rough-winged Swallow",
+    "correct": 8,
+    "total": 42
+  },
+  {
+    "index": 377,
+    "name": "Pacific Wren",
+    "correct": 4,
+    "total": 21
+  },
+  {
+    "index": 40,
+    "name": "Double-crested Cormorant (Immature)",
+    "correct": 10,
+    "total": 52
+  },
+  {
+    "index": 3,
+    "name": "Swainson's Hawk (Dark morph )",
+    "correct": 6,
+    "total": 30
+  },
+  {
+    "index": 4,
+    "name": "Red-tailed Hawk (Light morph adult)",
+    "correct": 12,
+    "total": 60
+  },
+  {
+    "index": 48,
+    "name": "Northern Harrier (Adult male)",
+    "correct": 12,
+    "total": 60
+  },
+  {
+    "index": 232,
+    "name": "White-winged Scoter (Female/juvenile)",
+    "correct": 6,
+    "total": 30
+  },
+  {
+    "index": 275,
+    "name": "Ruby-throated Hummingbird (Female, immature)",
+    "correct": 12,
+    "total": 60
+  },
+  {
+    "index": 518,
+    "name": "Golden-crowned Sparrow (Immature)",
+    "correct": 12,
+    "total": 60
+  },
+  {
+    "index": 467,
+    "name": "Western Wood-Pewee",
+    "correct": 10,
+    "total": 49
+  },
+  {
+    "index": 420,
+    "name": "Palm Warbler",
+    "correct": 9,
+    "total": 44
+  },
+  {
+    "index": 353,
+    "name": "Cave Swallow",
+    "correct": 7,
+    "total": 34
+  },
+  {
+    "index": 342,
+    "name": "Yellow-rumped Warbler (Winter/juvenile Myrtle)",
+    "correct": 11,
+    "total": 53
+  },
+  {
+    "index": 530,
+    "name": "Bobolink (Female/juvenile/nonbreeding male)",
+    "correct": 7,
+    "total": 33
+  },
+  {
+    "index": 329,
+    "name": "Bullock's Oriole (Adult male)",
+    "correct": 11,
+    "total": 51
+  },
+  {
+    "index": 281,
+    "name": "Rufous Hummingbird (Female, immature)",
+    "correct": 8,
+    "total": 37
+  },
+  {
+    "index": 452,
+    "name": "Dickcissel",
+    "correct": 13,
+    "total": 60
+  },
+  {
+    "index": 475,
+    "name": "Ash-throated Flycatcher",
+    "correct": 9,
+    "total": 41
+  },
+  {
+    "index": 381,
+    "name": "Black-tailed Gnatcatcher",
+    "correct": 5,
+    "total": 22
+  },
+  {
+    "index": 296,
+    "name": "Purple Martin (Adult male)",
+    "correct": 8,
+    "total": 35
+  },
+  {
+    "index": 537,
+    "name": "Baltimore Oriole (Female/Immature male)",
+    "correct": 11,
+    "total": 48
+  },
+  {
+    "index": 352,
+    "name": "Cliff Swallow",
+    "correct": 7,
+    "total": 30
+  },
+  {
+    "index": 533,
+    "name": "Brewer's Blackbird (Male)",
+    "correct": 14,
+    "total": 60
+  },
+  {
+    "index": 337,
+    "name": "Lesser Goldfinch (Adult Male)",
+    "correct": 14,
+    "total": 59
+  },
+  {
+    "index": 355,
+    "name": "Carolina Chickadee",
+    "correct": 14,
+    "total": 58
+  },
+  {
+    "index": 426,
+    "name": "Hermit Warbler",
+    "correct": 9,
+    "total": 37
+  },
+  {
+    "index": 468,
+    "name": "Eastern Wood-Pewee",
+    "correct": 12,
+    "total": 49
+  },
+  {
+    "index": 33,
+    "name": "Red-throated Loon (Breeding)",
+    "correct": 3,
+    "total": 12
+  },
+  {
+    "index": 100,
+    "name": "Tundra Swan",
+    "correct": 7,
+    "total": 28
+  },
+  {
+    "index": 104,
+    "name": "Long-tailed Duck (Summer male)",
+    "correct": 3,
+    "total": 12
+  },
+  {
+    "index": 202,
+    "name": "Black Guillemot (Nonbreeding, juvenile)",
+    "correct": 3,
+    "total": 12
+  },
+  {
+    "index": 524,
+    "name": "Rose-breasted Grosbeak (Female/immature male)",
+    "correct": 12,
+    "total": 48
+  },
+  {
+    "index": 160,
+    "name": "Western Sandpiper",
+    "correct": 13,
+    "total": 51
+  },
+  {
+    "index": 18,
+    "name": "Greater Scaup (Breeding male)",
+    "correct": 11,
+    "total": 43
+  },
+  {
+    "index": 257,
+    "name": "Bald Eagle (Immature, juvenile)",
+    "correct": 11,
+    "total": 43
+  },
+  {
+    "index": 137,
+    "name": "Red-tailed Hawk (Dark morph)",
+    "correct": 8,
+    "total": 30
+  },
+  {
+    "index": 85,
+    "name": "Great Black-backed Gull (Adult)",
+    "correct": 11,
+    "total": 41
+  },
+  {
+    "index": 5,
+    "name": "Snow Goose (White morph)",
+    "correct": 7,
+    "total": 26
+  },
+  {
+    "index": 461,
+    "name": "Gray-crowned Rosy-Finch",
+    "correct": 10,
+    "total": 37
+  },
+  {
+    "index": 126,
+    "name": "Glossy Ibis",
+    "correct": 12,
+    "total": 44
+  },
+  {
+    "index": 211,
+    "name": "Glaucous-winged Gull (Immature)",
+    "correct": 6,
+    "total": 22
+  },
+  {
+    "index": 464,
+    "name": "Common Redpoll",
+    "correct": 11,
+    "total": 40
+  },
+  {
+    "index": 465,
+    "name": "Hoary Redpoll",
+    "correct": 8,
+    "total": 29
+  },
+  {
+    "index": 71,
+    "name": "Rufous Hummingbird (Adult Male)",
+    "correct": 14,
+    "total": 50
+  },
+  {
+    "index": 136,
+    "name": "Swainson's Hawk (Light morph )",
+    "correct": 11,
+    "total": 39
+  },
+  {
+    "index": 159,
+    "name": "Semipalmated Sandpiper",
+    "correct": 17,
+    "total": 60
+  },
+  {
+    "index": 446,
+    "name": "Song Sparrow",
+    "correct": 17,
+    "total": 60
+  },
+  {
+    "index": 187,
+    "name": "Vaux's Swift",
+    "correct": 8,
+    "total": 28
+  },
+  {
+    "index": 278,
+    "name": "Costa's Hummingbird (Female, immature)",
+    "correct": 6,
+    "total": 21
+  },
+  {
+    "index": 348,
+    "name": "Tree Swallow",
+    "correct": 16,
+    "total": 56
+  },
+  {
+    "index": 223,
+    "name": "Northern Pintail (Female/Eclipse male)",
+    "correct": 7,
+    "total": 24
+  },
+  {
+    "index": 525,
+    "name": "Black-headed Grosbeak (Female/immature male)",
+    "correct": 14,
+    "total": 48
+  },
+  {
+    "index": 540,
+    "name": "Cassin's Finch (Female/immature)",
+    "correct": 7,
+    "total": 24
+  },
+  {
+    "index": 344,
+    "name": "Fish Crow",
+    "correct": 9,
+    "total": 30
+  },
+  {
+    "index": 328,
+    "name": "Hooded Oriole (Adult male)",
+    "correct": 13,
+    "total": 43
+  },
+  {
+    "index": 102,
+    "name": "Mottled Duck",
+    "correct": 9,
+    "total": 29
+  },
+  {
+    "index": 212,
+    "name": "Great Black-backed Gull (Immature)",
+    "correct": 10,
+    "total": 32
+  },
+  {
+    "index": 418,
+    "name": "Blackburnian Warbler",
+    "correct": 16,
+    "total": 51
+  },
+  {
+    "index": 549,
+    "name": "European Starling (Juvenile)",
+    "correct": 11,
+    "total": 35
+  },
+  {
+    "index": 354,
+    "name": "Barn Swallow",
+    "correct": 18,
+    "total": 57
+  },
+  {
+    "index": 123,
+    "name": "Tricolored Heron",
+    "correct": 19,
+    "total": 60
+  },
+  {
+    "index": 219,
+    "name": "Mallard (Female/Eclipse male)",
+    "correct": 19,
+    "total": 60
+  },
+  {
+    "index": 260,
+    "name": "Cooper's Hawk (Immature)",
+    "correct": 19,
+    "total": 60
+  },
+  {
+    "index": 507,
+    "name": "Common Yellowthroat (Female/immature male)",
+    "correct": 19,
+    "total": 60
+  },
+  {
+    "index": 460,
+    "name": "Orchard Oriole (Immature Male)",
+    "correct": 8,
+    "total": 25
+  },
+  {
+    "index": 214,
+    "name": "Snow Goose (Blue morph)",
+    "correct": 9,
+    "total": 28
+  },
+  {
+    "index": 471,
+    "name": "Cordilleran Flycatcher",
+    "correct": 10,
+    "total": 31
+  },
+  {
+    "index": 101,
+    "name": "American Black Duck",
+    "correct": 12,
+    "total": 37
+  },
+  {
+    "index": 287,
+    "name": "Ruddy Duck (Female/juvenile)",
+    "correct": 13,
+    "total": 40
+  },
+  {
+    "index": 453,
+    "name": "Eastern Meadowlark",
+    "correct": 13,
+    "total": 40
+  },
+  {
+    "index": 411,
+    "name": "Orange-crowned Warbler",
+    "correct": 19,
+    "total": 58
+  },
+  {
+    "index": 200,
+    "name": "Hairy Woodpecker",
+    "correct": 20,
+    "total": 60
+  },
+  {
+    "index": 227,
+    "name": "Ring-necked Duck (Female/Eclipse male)",
+    "correct": 8,
+    "total": 24
+  },
+  {
+    "index": 235,
+    "name": "Common Goldeneye (Female/Eclipse male)",
+    "correct": 11,
+    "total": 33
+  },
+  {
+    "index": 251,
+    "name": "Great Cormorant (Immature)",
+    "correct": 8,
+    "total": 24
+  },
+  {
+    "index": 264,
+    "name": "Golden Eagle (Immature)",
+    "correct": 10,
+    "total": 30
+  },
+  {
+    "index": 366,
+    "name": "Bushtit",
+    "correct": 20,
+    "total": 60
+  },
+  {
+    "index": 430,
+    "name": "Yellow-breasted Chat",
+    "correct": 20,
+    "total": 60
+  },
+  {
+    "index": 442,
+    "name": "Vesper Sparrow",
+    "correct": 20,
+    "total": 60
+  },
+  {
+    "index": 450,
+    "name": "Summer Tanager (Female)",
+    "correct": 11,
+    "total": 33
+  },
+  {
+    "index": 503,
+    "name": "Purple Martin (Female/juvenile)",
+    "correct": 12,
+    "total": 36
+  },
+  {
+    "index": 440,
+    "name": "Brewer's Sparrow",
+    "correct": 12,
+    "total": 35
+  },
+  {
+    "index": 511,
+    "name": "Chestnut-sided Warbler (Female/immature male)",
+    "correct": 12,
+    "total": 35
+  },
+  {
+    "index": 259,
+    "name": "Sharp-shinned Hawk (Immature)",
+    "correct": 20,
+    "total": 58
+  },
+  {
+    "index": 52,
+    "name": "Broad-winged Hawk (Adult)",
+    "correct": 9,
+    "total": 26
+  },
+  {
+    "index": 88,
+    "name": "Caspian Tern",
+    "correct": 17,
+    "total": 49
+  },
+  {
+    "index": 77,
+    "name": "Black-legged Kittiwake (Adult)",
+    "correct": 8,
+    "total": 23
+  },
+  {
+    "index": 87,
+    "name": "Mew Gull",
+    "correct": 8,
+    "total": 23
+  },
+  {
+    "index": 121,
+    "name": "Great Egret",
+    "correct": 21,
+    "total": 60
+  },
+  {
+    "index": 289,
+    "name": "Red-tailed Hawk (Light morph immature)",
+    "correct": 21,
+    "total": 60
+  },
+  {
+    "index": 482,
+    "name": "Northern Shrike",
+    "correct": 21,
+    "total": 60
+  },
+  {
+    "index": 65,
+    "name": "Ruby-throated Hummingbird (Adult Male)",
+    "correct": 19,
+    "total": 54
+  },
+  {
+    "index": 449,
+    "name": "Dark-eyed Junco (Pink-sided)",
+    "correct": 11,
+    "total": 31
+  },
+  {
+    "index": 526,
+    "name": "Blue Grosbeak (Female/juvenile)",
+    "correct": 15,
+    "total": 42
+  },
+  {
+    "index": 185,
+    "name": "Common Nighthawk",
+    "correct": 14,
+    "total": 39
+  },
+  {
+    "index": 236,
+    "name": "Barrow's Goldeneye (Female/Eclipse male)",
+    "correct": 9,
+    "total": 25
+  },
+  {
+    "index": 456,
+    "name": "Common Grackle",
+    "correct": 21,
+    "total": 58
+  },
+  {
+    "index": 233,
+    "name": "Black Scoter (Female/juvenile)",
+    "correct": 8,
+    "total": 22
+  },
+  {
+    "index": 277,
+    "name": "Anna's Hummingbird (Female, immature)",
+    "correct": 19,
+    "total": 52
+  },
+  {
+    "index": 258,
+    "name": "Northern Harrier (Female, immature)",
+    "correct": 22,
+    "total": 60
+  },
+  {
+    "index": 217,
+    "name": "Gadwall (Female/Eclipse male)",
+    "correct": 7,
+    "total": 19
+  },
+  {
+    "index": 333,
+    "name": "Cassin's Finch (Adult Male)",
+    "correct": 14,
+    "total": 38
+  },
+  {
+    "index": 283,
+    "name": "Red-headed Woodpecker (Immature)",
+    "correct": 13,
+    "total": 35
+  },
+  {
+    "index": 194,
+    "name": "Yellow-bellied Sapsucker",
+    "correct": 22,
+    "total": 59
+  },
+  {
+    "index": 513,
+    "name": "Black-throated Blue Warbler (Female/Immature male)",
+    "correct": 12,
+    "total": 32
+  },
+  {
+    "index": 539,
+    "name": "Purple Finch (Female/immature)",
+    "correct": 17,
+    "total": 45
+  },
+  {
+    "index": 252,
+    "name": "Little Blue Heron (Immature)",
+    "correct": 14,
+    "total": 37
+  },
+  {
+    "index": 86,
+    "name": "Bonaparte's Gull",
+    "correct": 22,
+    "total": 58
+  },
+  {
+    "index": 225,
+    "name": "Canvasback (Female/Eclipse male)",
+    "correct": 11,
+    "total": 29
+  },
+  {
+    "index": 262,
+    "name": "Broad-winged Hawk (Immature)",
+    "correct": 11,
+    "total": 29
+  },
+  {
+    "index": 140,
+    "name": "Prairie Falcon",
+    "correct": 16,
+    "total": 42
+  },
+  {
+    "index": 311,
+    "name": "Golden-crowned Sparrow (Adult)",
+    "correct": 16,
+    "total": 42
+  },
+  {
+    "index": 173,
+    "name": "Yellow-billed Cuckoo",
+    "correct": 18,
+    "total": 47
+  },
+  {
+    "index": 313,
+    "name": "Chipping Sparrow (Breeding)",
+    "correct": 23,
+    "total": 60
+  },
+  {
+    "index": 490,
+    "name": "Warbling Vireo",
+    "correct": 23,
+    "total": 60
+  },
+  {
+    "index": 116,
+    "name": "Pelagic Cormorant",
+    "correct": 10,
+    "total": 26
+  },
+  {
+    "index": 495,
+    "name": "Florida Scrub-Jay",
+    "correct": 10,
+    "total": 26
+  },
+  {
+    "index": 168,
+    "name": "White-winged Dove",
+    "correct": 22,
+    "total": 57
+  },
+  {
+    "index": 436,
+    "name": "California Towhee",
+    "correct": 17,
+    "total": 44
+  },
+  {
+    "index": 553,
+    "name": "Yellow-rumped Warbler (Winter/juvenile Audubon's)",
+    "correct": 17,
+    "total": 44
+  },
+  {
+    "index": 266,
+    "name": "Peregrine Falcon (Immature)",
+    "correct": 12,
+    "total": 31
+  },
+  {
+    "index": 298,
+    "name": "Phainopepla (Female/juvenile)",
+    "correct": 7,
+    "total": 18
+  },
+  {
+    "index": 433,
+    "name": "Eastern Towhee",
+    "correct": 21,
+    "total": 54
+  },
+  {
+    "index": 69,
+    "name": "Calliope Hummingbird (Adult Male)",
+    "correct": 16,
+    "total": 41
+  },
+  {
+    "index": 431,
+    "name": "Green-tailed Towhee",
+    "correct": 11,
+    "total": 28
+  },
+  {
+    "index": 114,
+    "name": "Brandt's Cormorant",
+    "correct": 13,
+    "total": 33
+  },
+  {
+    "index": 93,
+    "name": "Black Skimmer",
+    "correct": 21,
+    "total": 53
+  },
+  {
+    "index": 375,
+    "name": "Bewick's Wren",
+    "correct": 23,
+    "total": 58
+  },
+  {
+    "index": 249,
+    "name": "Northern Gannet (Immature/Juvenile)",
+    "correct": 8,
+    "total": 20
+  },
+  {
+    "index": 405,
+    "name": "Louisiana Waterthrush",
+    "correct": 17,
+    "total": 42
+  },
+  {
+    "index": 78,
+    "name": "Laughing Gull (Breeding)",
+    "correct": 24,
+    "total": 59
+  },
+  {
+    "index": 529,
+    "name": "Painted Bunting (Female/juvenile)",
+    "correct": 16,
+    "total": 39
+  },
+  {
+    "index": 220,
+    "name": "Blue-winged Teal  (Female/juvenile)",
+    "correct": 7,
+    "total": 17
+  },
+  {
+    "index": 551,
+    "name": "Summer Tanager (Immature Male)",
+    "correct": 7,
+    "total": 17
+  },
+  {
+    "index": 80,
+    "name": "Ring-billed Gull (Adult)",
+    "correct": 25,
+    "total": 60
+  },
+  {
+    "index": 151,
+    "name": "Willet",
+    "correct": 25,
+    "total": 60
+  },
+  {
+    "index": 246,
+    "name": "Horned Grebe (Nonbreeding/juvenile)",
+    "correct": 25,
+    "total": 60
+  },
+  {
+    "index": 327,
+    "name": "Brown-headed Cowbird (Male)",
+    "correct": 25,
+    "total": 60
+  },
+  {
+    "index": 444,
+    "name": "Savannah Sparrow",
+    "correct": 25,
+    "total": 60
+  },
+  {
+    "index": 481,
+    "name": "Loggerhead Shrike",
+    "correct": 25,
+    "total": 60
+  },
+  {
+    "index": 92,
+    "name": "Royal Tern",
+    "correct": 16,
+    "total": 38
+  },
+  {
+    "index": 112,
+    "name": "Clark's Grebe",
+    "correct": 16,
+    "total": 38
+  },
+  {
+    "index": 198,
+    "name": "Nuttall's Woodpecker",
+    "correct": 19,
+    "total": 45
+  },
+  {
+    "index": 234,
+    "name": "Bufflehead (Female/immature male)",
+    "correct": 14,
+    "total": 33
+  },
+  {
+    "index": 229,
+    "name": "Lesser Scaup (Female/Eclipse male)",
+    "correct": 15,
+    "total": 35
+  },
+  {
+    "index": 368,
+    "name": "White-breasted Nuthatch",
+    "correct": 26,
+    "total": 60
+  },
+  {
+    "index": 56,
+    "name": "Peregrine Falcon (Adult)",
+    "correct": 20,
+    "total": 46
+  },
+  {
+    "index": 167,
+    "name": "Eurasian Collared-Dove",
+    "correct": 26,
+    "total": 59
+  },
+  {
+    "index": 284,
+    "name": "Northern Flicker (Red-shafted)",
+    "correct": 26,
+    "total": 59
+  },
+  {
+    "index": 532,
+    "name": "Yellow-headed Blackbird (Female/Immature Male)",
+    "correct": 15,
+    "total": 34
+  },
+  {
+    "index": 250,
+    "name": "Double-crested Cormorant (Adult)",
+    "correct": 24,
+    "total": 54
+  },
+  {
+    "index": 309,
+    "name": "Harris's Sparrow (Adult)",
+    "correct": 12,
+    "total": 27
+  },
+  {
+    "index": 84,
+    "name": "Glaucous-winged Gull (Adult)",
+    "correct": 17,
+    "total": 38
+  },
+  {
+    "index": 485,
+    "name": "Yellow-throated Vireo",
+    "correct": 17,
+    "total": 38
+  },
+  {
+    "index": 534,
+    "name": "Brown-headed Cowbird (Female/Juvenile)",
+    "correct": 22,
+    "total": 49
+  },
+  {
+    "index": 72,
+    "name": "Allen's Hummingbird (Adult Male)",
+    "correct": 27,
+    "total": 60
+  },
+  {
+    "index": 152,
+    "name": "Lesser Yellowlegs",
+    "correct": 27,
+    "total": 60
+  },
+  {
+    "index": 245,
+    "name": "Common Loon (Nonbreeding/juvenile)",
+    "correct": 27,
+    "total": 60
+  },
+  {
+    "index": 153,
+    "name": "Whimbrel",
+    "correct": 23,
+    "total": 51
+  },
+  {
+    "index": 359,
+    "name": "Boreal Chickadee",
+    "correct": 19,
+    "total": 42
+  },
+  {
+    "index": 206,
+    "name": "Heermann's Gull (Immature)",
+    "correct": 10,
+    "total": 22
+  },
+  {
+    "index": 240,
+    "name": "California Quail (Female/juvenile)",
+    "correct": 10,
+    "total": 22
+  },
+  {
+    "index": 267,
+    "name": "Purple Gallinule (Immature)",
+    "correct": 5,
+    "total": 11
+  },
+  {
+    "index": 398,
+    "name": "Curve-billed Thrasher",
+    "correct": 21,
+    "total": 46
+  },
+  {
+    "index": 340,
+    "name": "House Sparrow (Male)",
+    "correct": 27,
+    "total": 59
+  },
+  {
+    "index": 133,
+    "name": "White-tailed Kite",
+    "correct": 6,
+    "total": 13
+  },
+  {
+    "index": 462,
+    "name": "Black Rosy-Finch",
+    "correct": 12,
+    "total": 26
+  },
+  {
+    "index": 478,
+    "name": "Western Kingbird",
+    "correct": 24,
+    "total": 52
+  },
+  {
+    "index": 424,
+    "name": "Black-throated Gray Warbler",
+    "correct": 19,
+    "total": 41
+  },
+  {
+    "index": 434,
+    "name": "Rufous-crowned Sparrow",
+    "correct": 19,
+    "total": 41
+  },
+  {
+    "index": 538,
+    "name": "Pine Grosbeak (Female/juvenile)",
+    "correct": 19,
+    "total": 41
+  },
+  {
+    "index": 120,
+    "name": "Great Blue Heron",
+    "correct": 28,
+    "total": 60
+  },
+  {
+    "index": 290,
+    "name": "Dark-eyed Junco (Slate-colored)",
+    "correct": 28,
+    "total": 60
+  },
+  {
+    "index": 347,
+    "name": "Horned Lark",
+    "correct": 28,
+    "total": 60
+  },
+  {
+    "index": 429,
+    "name": "Wilson's Warbler",
+    "correct": 28,
+    "total": 60
+  },
+  {
+    "index": 473,
+    "name": "Eastern Phoebe",
+    "correct": 28,
+    "total": 60
+  },
+  {
+    "index": 174,
+    "name": "Black-billed Cuckoo",
+    "correct": 15,
+    "total": 32
+  },
+  {
+    "index": 543,
+    "name": "White-winged Crossbill (Female/juvenile)",
+    "correct": 15,
+    "total": 32
+  },
+  {
+    "index": 226,
+    "name": "Redhead (Female/Eclipse male)",
+    "correct": 8,
+    "total": 17
+  },
+  {
+    "index": 544,
+    "name": "Lesser Goldfinch (Female/juvenile)",
+    "correct": 17,
+    "total": 36
+  },
+  {
+    "index": 61,
+    "name": "Sanderling (Breeding)",
+    "correct": 9,
+    "total": 19
+  },
+  {
+    "index": 369,
+    "name": "Pygmy Nuthatch",
+    "correct": 18,
+    "total": 38
+  },
+  {
+    "index": 70,
+    "name": "Broad-tailed Hummingbird (Adult Male)",
+    "correct": 21,
+    "total": 44
+  },
+  {
+    "index": 451,
+    "name": "Pyrrhuloxia",
+    "correct": 23,
+    "total": 48
+  },
+  {
+    "index": 66,
+    "name": "Black-chinned Hummingbird (Adult Male)",
+    "correct": 24,
+    "total": 50
+  },
+  {
+    "index": 380,
+    "name": "Blue-gray Gnatcatcher",
+    "correct": 29,
+    "total": 60
+  },
+  {
+    "index": 135,
+    "name": "Harris's Hawk",
+    "correct": 21,
+    "total": 43
+  },
+  {
+    "index": 305,
+    "name": "Blackpoll Warbler (Breeding male)",
+    "correct": 21,
+    "total": 43
+  },
+  {
+    "index": 243,
+    "name": "Red-throated Loon (Nonbreeding/juvenile)",
+    "correct": 23,
+    "total": 47
+  },
+  {
+    "index": 387,
+    "name": "Western Bluebird",
+    "correct": 29,
+    "total": 59
+  },
+  {
+    "index": 96,
+    "name": "Cackling Goose",
+    "correct": 7,
+    "total": 14
+  },
+  {
+    "index": 129,
+    "name": "Black Vulture",
+    "correct": 24,
+    "total": 48
+  },
+  {
+    "index": 178,
+    "name": "Eastern Screech-Owl",
+    "correct": 25,
+    "total": 50
+  },
+  {
+    "index": 365,
+    "name": "Verdin",
+    "correct": 16,
+    "total": 32
+  },
+  {
+    "index": 374,
+    "name": "Carolina Wren",
+    "correct": 30,
+    "total": 60
+  },
+  {
+    "index": 419,
+    "name": "Yellow Warbler",
+    "correct": 30,
+    "total": 60
+  },
+  {
+    "index": 428,
+    "name": "Canada Warbler",
+    "correct": 30,
+    "total": 60
+  },
+  {
+    "index": 491,
+    "name": "Red-eyed Vireo",
+    "correct": 30,
+    "total": 60
+  },
+  {
+    "index": 516,
+    "name": "Harris's Sparrow (Immature)",
+    "correct": 17,
+    "total": 34
+  },
+  {
+    "index": 443,
+    "name": "Lark Sparrow",
+    "correct": 30,
+    "total": 59
+  },
+  {
+    "index": 265,
+    "name": "American Kestrel (Female, immature)",
+    "correct": 28,
+    "total": 55
+  },
+  {
+    "index": 415,
+    "name": "Hooded Warbler",
+    "correct": 25,
+    "total": 49
+  },
+  {
+    "index": 509,
+    "name": "Magnolia Warbler (Female/immature male)",
+    "correct": 23,
+    "total": 45
+  },
+  {
+    "index": 26,
+    "name": "Barrow's Goldeneye (Breeding male)",
+    "correct": 18,
+    "total": 35
+  },
+  {
+    "index": 161,
+    "name": "Least Sandpiper",
+    "correct": 31,
+    "total": 60
+  },
+  {
+    "index": 363,
+    "name": "Tufted Titmouse",
+    "correct": 31,
+    "total": 60
+  },
+  {
+    "index": 416,
+    "name": "Cape May Warbler",
+    "correct": 31,
+    "total": 60
+  },
+  {
+    "index": 222,
+    "name": "Northern Shoveler (Female/Eclipse male)",
+    "correct": 21,
+    "total": 40
+  },
+  {
+    "index": 548,
+    "name": "Vermilion Flycatcher (Female, immature)",
+    "correct": 19,
+    "total": 36
+  },
+  {
+    "index": 476,
+    "name": "Great Crested Flycatcher",
+    "correct": 28,
+    "total": 53
+  },
+  {
+    "index": 177,
+    "name": "Western Screech-Owl",
+    "correct": 18,
+    "total": 34
+  },
+  {
+    "index": 268,
+    "name": "Common Gallinule (Immature)",
+    "correct": 8,
+    "total": 15
+  },
+  {
+    "index": 49,
+    "name": "Sharp-shinned Hawk (Adult )",
+    "correct": 31,
+    "total": 58
+  },
+  {
+    "index": 554,
+    "name": "Dark-eyed Junco (Red-backed/Gray-headed)",
+    "correct": 23,
+    "total": 43
+  },
+  {
+    "index": 406,
+    "name": "Northern Waterthrush",
+    "correct": 30,
+    "total": 56
+  },
+  {
+    "index": 195,
+    "name": "Red-naped Sapsucker",
+    "correct": 29,
+    "total": 54
+  },
+  {
+    "index": 291,
+    "name": "Yellow-rumped Warbler (Breeding Myrtle)",
+    "correct": 32,
+    "total": 59
+  },
+  {
+    "index": 413,
+    "name": "MacGillivray's Warbler",
+    "correct": 25,
+    "total": 46
+  },
+  {
+    "index": 230,
+    "name": "Harlequin Duck (Female/juvenile)",
+    "correct": 12,
+    "total": 22
+  },
+  {
+    "index": 285,
+    "name": "Common Eider (Immature/Eclipse male)",
+    "correct": 12,
+    "total": 22
+  },
+  {
+    "index": 441,
+    "name": "Field Sparrow",
+    "correct": 28,
+    "total": 51
+  },
+  {
+    "index": 448,
+    "name": "Swamp Sparrow",
+    "correct": 33,
+    "total": 60
+  },
+  {
+    "index": 519,
+    "name": "Dark-eyed Junco (White-winged)",
+    "correct": 5,
+    "total": 9
+  },
+  {
+    "index": 335,
+    "name": "Red Crossbill (Adult Male)",
+    "correct": 14,
+    "total": 25
+  },
+  {
+    "index": 379,
+    "name": "Marsh Wren",
+    "correct": 34,
+    "total": 60
+  },
+  {
+    "index": 68,
+    "name": "Costa's Hummingbird (Adult Male)",
+    "correct": 21,
+    "total": 37
+  },
+  {
+    "index": 99,
+    "name": "Trumpeter Swan",
+    "correct": 21,
+    "total": 37
+  },
+  {
+    "index": 239,
+    "name": "Red-breasted Merganser (Female/immature male)",
+    "correct": 25,
+    "total": 44
+  },
+  {
+    "index": 319,
+    "name": "Blue Grosbeak (Adult Male)",
+    "correct": 33,
+    "total": 58
+  },
+  {
+    "index": 474,
+    "name": "Say's Phoebe",
+    "correct": 33,
+    "total": 58
+  },
+  {
+    "index": 13,
+    "name": "Northern Pintail (Breeding male)",
+    "correct": 24,
+    "total": 42
+  },
+  {
+    "index": 36,
+    "name": "Horned Grebe (Breeding)",
+    "correct": 20,
+    "total": 35
+  },
+  {
+    "index": 54,
+    "name": "Golden Eagle (Adult)",
+    "correct": 24,
+    "total": 42
+  },
+  {
+    "index": 105,
+    "name": "Ruddy Duck (Winter male)",
+    "correct": 16,
+    "total": 28
+  },
+  {
+    "index": 308,
+    "name": "White-throated Sparrow (White-striped)",
+    "correct": 34,
+    "total": 59
+  },
+  {
+    "index": 343,
+    "name": "Northwestern Crow",
+    "correct": 11,
+    "total": 19
+  },
+  {
+    "index": 97,
+    "name": "Canada Goose",
+    "correct": 18,
+    "total": 31
+  },
+  {
+    "index": 231,
+    "name": "Surf Scoter (Female/immature)",
+    "correct": 14,
+    "total": 24
+  },
+  {
+    "index": 299,
+    "name": "Snow Bunting (Breeding adult)",
+    "correct": 7,
+    "total": 12
+  },
+  {
+    "index": 496,
+    "name": "Western Scrub-Jay",
+    "correct": 35,
+    "total": 60
+  },
+  {
+    "index": 280,
+    "name": "Broad-tailed Hummingbird (Female, immature)",
+    "correct": 17,
+    "total": 29
+  },
+  {
+    "index": 502,
+    "name": "Yellow-rumped Warbler (Breeding Audubon's)",
+    "correct": 34,
+    "total": 58
+  },
+  {
+    "index": 127,
+    "name": "White-faced Ibis",
+    "correct": 20,
+    "total": 34
+  },
+  {
+    "index": 463,
+    "name": "Brown-capped Rosy-Finch",
+    "correct": 20,
+    "total": 34
+  },
+  {
+    "index": 388,
+    "name": "Mountain Bluebird",
+    "correct": 29,
+    "total": 49
+  },
+  {
+    "index": 376,
+    "name": "House Wren",
+    "correct": 32,
+    "total": 54
+  },
+  {
+    "index": 21,
+    "name": "Surf Scoter (Male)",
+    "correct": 22,
+    "total": 37
+  },
+  {
+    "index": 300,
+    "name": "Common Yellowthroat (Adult Male)",
+    "correct": 36,
+    "total": 60
+  },
+  {
+    "index": 304,
+    "name": "Chestnut-sided Warbler (Breeding male)",
+    "correct": 36,
+    "total": 60
+  },
+  {
+    "index": 310,
+    "name": "White-crowned Sparrow (Adult)",
+    "correct": 36,
+    "total": 60
+  },
+  {
+    "index": 447,
+    "name": "Lincoln's Sparrow",
+    "correct": 36,
+    "total": 60
+  },
+  {
+    "index": 546,
+    "name": "Evening Grosbeak (Female/Juvenile)",
+    "correct": 36,
+    "total": 60
+  },
+  {
+    "index": 165,
+    "name": "Rock Pigeon",
+    "correct": 35,
+    "total": 58
+  },
+  {
+    "index": 391,
+    "name": "Swainson's Thrush",
+    "correct": 35,
+    "total": 58
+  },
+  {
+    "index": 19,
+    "name": "Lesser Scaup (Breeding male)",
+    "correct": 27,
+    "total": 44
+  },
+  {
+    "index": 397,
+    "name": "Brown Thrasher",
+    "correct": 35,
+    "total": 57
+  },
+  {
+    "index": 79,
+    "name": "Heermann's Gull (Adult)",
+    "correct": 24,
+    "total": 39
+  },
+  {
+    "index": 367,
+    "name": "Red-breasted Nuthatch",
+    "correct": 37,
+    "total": 60
+  },
+  {
+    "index": 401,
+    "name": "American Pipit",
+    "correct": 36,
+    "total": 58
+  },
+  {
+    "index": 480,
+    "name": "Scissor-tailed Flycatcher",
+    "correct": 23,
+    "total": 37
+  },
+  {
+    "index": 8,
+    "name": "American Wigeon (Breeding male)",
+    "correct": 28,
+    "total": 45
+  },
+  {
+    "index": 154,
+    "name": "Long-billed Curlew",
+    "correct": 33,
+    "total": 53
+  },
+  {
+    "index": 357,
+    "name": "Mountain Chickadee",
+    "correct": 33,
+    "total": 53
+  },
+  {
+    "index": 459,
+    "name": "Bronzed Cowbird",
+    "correct": 20,
+    "total": 32
+  },
+  {
+    "index": 470,
+    "name": "Pacific-slope Flycatcher",
+    "correct": 37,
+    "total": 59
+  },
+  {
+    "index": 15,
+    "name": "Canvasback (Breeding male)",
+    "correct": 27,
+    "total": 43
+  },
+  {
+    "index": 16,
+    "name": "Redhead (Breeding male)",
+    "correct": 17,
+    "total": 27
+  },
+  {
+    "index": 67,
+    "name": "Anna's Hummingbird (Adult Male)",
+    "correct": 34,
+    "total": 54
+  },
+  {
+    "index": 138,
+    "name": "Crested Caracara",
+    "correct": 34,
+    "total": 54
+  },
+  {
+    "index": 51,
+    "name": "Red-shouldered Hawk (Adult )",
+    "correct": 24,
+    "total": 38
+  },
+  {
+    "index": 106,
+    "name": "Scaled Quail",
+    "correct": 12,
+    "total": 19
+  },
+  {
+    "index": 218,
+    "name": "American Wigeon (Female/Eclipse male)",
+    "correct": 12,
+    "total": 19
+  },
+  {
+    "index": 370,
+    "name": "Brown-headed Nuthatch",
+    "correct": 24,
+    "total": 38
+  },
+  {
+    "index": 483,
+    "name": "White-eyed Vireo",
+    "correct": 36,
+    "total": 57
+  },
+  {
+    "index": 122,
+    "name": "Snowy Egret",
+    "correct": 31,
+    "total": 49
+  },
+  {
+    "index": 110,
+    "name": "Pied-billed Grebe",
+    "correct": 38,
+    "total": 60
+  },
+  {
+    "index": 293,
+    "name": "Fox Sparrow (Red)",
+    "correct": 38,
+    "total": 60
+  },
+  {
+    "index": 386,
+    "name": "Eastern Bluebird",
+    "correct": 38,
+    "total": 60
+  },
+  {
+    "index": 404,
+    "name": "Ovenbird",
+    "correct": 38,
+    "total": 60
+  },
+  {
+    "index": 81,
+    "name": "Western Gull (Adult)",
+    "correct": 21,
+    "total": 33
+  },
+  {
+    "index": 237,
+    "name": "Hooded Merganser (Female/immature male)",
+    "correct": 21,
+    "total": 33
+  },
+  {
+    "index": 303,
+    "name": "Bay-breasted Warbler (Breeding male)",
+    "correct": 21,
+    "total": 33
+  },
+  {
+    "index": 191,
+    "name": "Gila Woodpecker",
+    "correct": 32,
+    "total": 50
+  },
+  {
+    "index": 74,
+    "name": "Northern Flicker (Yellow-shafted)",
+    "correct": 38,
+    "total": 59
+  },
+  {
+    "index": 150,
+    "name": "Greater Yellowlegs",
+    "correct": 38,
+    "total": 59
+  },
+  {
+    "index": 25,
+    "name": "Common Goldeneye (Breeding male)",
+    "correct": 33,
+    "total": 51
+  },
+  {
+    "index": 492,
+    "name": "Gray Jay",
+    "correct": 35,
+    "total": 54
+  },
+  {
+    "index": 35,
+    "name": "Common Loon (Breeding)",
+    "correct": 39,
+    "total": 60
+  },
+  {
+    "index": 45,
+    "name": "Yellow-crowned Night-Heron (Adult)",
+    "correct": 39,
+    "total": 60
+  },
+  {
+    "index": 169,
+    "name": "Mourning Dove",
+    "correct": 39,
+    "total": 60
+  },
+  {
+    "index": 193,
+    "name": "Red-bellied Woodpecker",
+    "correct": 39,
+    "total": 60
+  },
+  {
+    "index": 201,
+    "name": "Pileated Woodpecker",
+    "correct": 39,
+    "total": 60
+  },
+  {
+    "index": 316,
+    "name": "Northern Cardinal (Adult Male)",
+    "correct": 39,
+    "total": 60
+  },
+  {
+    "index": 395,
+    "name": "Gray Catbird",
+    "correct": 39,
+    "total": 60
+  },
+  {
+    "index": 454,
+    "name": "Western Meadowlark",
+    "correct": 39,
+    "total": 60
+  },
+  {
+    "index": 479,
+    "name": "Eastern Kingbird",
+    "correct": 39,
+    "total": 60
+  },
+  {
+    "index": 253,
+    "name": "Reddish Egret (White morph)",
+    "correct": 15,
+    "total": 23
+  },
+  {
+    "index": 271,
+    "name": "Sanderling (Nonbreeding/juvenile)",
+    "correct": 32,
+    "total": 49
+  },
+  {
+    "index": 176,
+    "name": "Barn Owl",
+    "correct": 34,
+    "total": 52
+  },
+  {
+    "index": 332,
+    "name": "Purple Finch (Adult Male)",
+    "correct": 34,
+    "total": 52
+  },
+  {
+    "index": 437,
+    "name": "Abert's Towhee",
+    "correct": 19,
+    "total": 29
+  },
+  {
+    "index": 28,
+    "name": "Common Merganser (Breeding male)",
+    "correct": 21,
+    "total": 32
+  },
+  {
+    "index": 505,
+    "name": "Phainopepla (Male)",
+    "correct": 23,
+    "total": 35
+  },
+  {
+    "index": 63,
+    "name": "Wilson's Phalarope (Breeding)",
+    "correct": 35,
+    "total": 53
+  },
+  {
+    "index": 149,
+    "name": "Solitary Sandpiper",
+    "correct": 37,
+    "total": 56
+  },
+  {
+    "index": 292,
+    "name": "European Starling (Breeding Adult)",
+    "correct": 39,
+    "total": 59
+  },
+  {
+    "index": 12,
+    "name": "Northern Shoveler (Breeding male)",
+    "correct": 40,
+    "total": 60
+  },
+  {
+    "index": 117,
+    "name": "Anhinga",
+    "correct": 40,
+    "total": 60
+  },
+  {
+    "index": 186,
+    "name": "Chimney Swift",
+    "correct": 22,
+    "total": 33
+  },
+  {
+    "index": 383,
+    "name": "Golden-crowned Kinglet",
+    "correct": 34,
+    "total": 51
+  },
+  {
+    "index": 384,
+    "name": "Ruby-crowned Kinglet",
+    "correct": 40,
+    "total": 60
+  },
+  {
+    "index": 500,
+    "name": "Yellow-billed Magpie",
+    "correct": 18,
+    "total": 27
+  },
+  {
+    "index": 541,
+    "name": "House Finch (Female/immature)",
+    "correct": 35,
+    "total": 52
+  },
+  {
+    "index": 393,
+    "name": "Wood Thrush",
+    "correct": 31,
+    "total": 46
+  },
+  {
+    "index": 372,
+    "name": "Cactus Wren",
+    "correct": 29,
+    "total": 43
+  },
+  {
+    "index": 324,
+    "name": "Red-winged Blackbird (Male)",
+    "correct": 40,
+    "total": 59
+  },
+  {
+    "index": 113,
+    "name": "Wood Stork",
+    "correct": 38,
+    "total": 56
+  },
+  {
+    "index": 273,
+    "name": "Wilson's Phalarope (Nonbreeding, juvenile)",
+    "correct": 19,
+    "total": 28
+  },
+  {
+    "index": 362,
+    "name": "Juniper Titmouse",
+    "correct": 17,
+    "total": 25
+  },
+  {
+    "index": 390,
+    "name": "Veery",
+    "correct": 28,
+    "total": 41
+  },
+  {
+    "index": 98,
+    "name": "Mute Swan",
+    "correct": 41,
+    "total": 60
+  },
+  {
+    "index": 402,
+    "name": "Bohemian Waxwing",
+    "correct": 41,
+    "total": 60
+  },
+  {
+    "index": 425,
+    "name": "Townsend's Warbler",
+    "correct": 41,
+    "total": 60
+  },
+  {
+    "index": 95,
+    "name": "Brant",
+    "correct": 22,
+    "total": 32
+  },
+  {
+    "index": 37,
+    "name": "Red-necked Grebe (Breeding)",
+    "correct": 20,
+    "total": 29
+  },
+  {
+    "index": 314,
+    "name": "Scarlet Tanager (Breeding Male)",
+    "correct": 34,
+    "total": 49
+  },
+  {
+    "index": 286,
+    "name": "Long-tailed Duck (Female/juvenile)",
+    "correct": 16,
+    "total": 23
+  },
+  {
+    "index": 24,
+    "name": "Bufflehead (Breeding male)",
+    "correct": 42,
+    "total": 60
+  },
+  {
+    "index": 181,
+    "name": "Northern Pygmy-Owl",
+    "correct": 35,
+    "total": 50
+  },
+  {
+    "index": 163,
+    "name": "Wilson's Snipe",
+    "correct": 39,
+    "total": 55
+  },
+  {
+    "index": 43,
+    "name": "Reddish Egret (Dark morph)",
+    "correct": 37,
+    "total": 52
+  },
+  {
+    "index": 111,
+    "name": "Western Grebe",
+    "correct": 30,
+    "total": 42
+  },
+  {
+    "index": 124,
+    "name": "Cattle Egret",
+    "correct": 35,
+    "total": 49
+  },
+  {
+    "index": 39,
+    "name": "Northern Gannet (Adult, Subadult)",
+    "correct": 43,
+    "total": 60
+  },
+  {
+    "index": 432,
+    "name": "Spotted Towhee",
+    "correct": 43,
+    "total": 60
+  },
+  {
+    "index": 545,
+    "name": "American Goldfinch (Female/Nonbreeding Male)",
+    "correct": 43,
+    "total": 60
+  },
+  {
+    "index": 216,
+    "name": "Wood Duck (Female/Eclipse male)",
+    "correct": 33,
+    "total": 46
+  },
+  {
+    "index": 320,
+    "name": "Lazuli Bunting (Adult Male)",
+    "correct": 33,
+    "total": 46
+  },
+  {
+    "index": 197,
+    "name": "Ladder-backed Woodpecker",
+    "correct": 36,
+    "total": 50
+  },
+  {
+    "index": 94,
+    "name": "Greater White-fronted Goose",
+    "correct": 24,
+    "total": 33
+  },
+  {
+    "index": 192,
+    "name": "Golden-fronted Woodpecker",
+    "correct": 24,
+    "total": 33
+  },
+  {
+    "index": 323,
+    "name": "Bobolink (Breeding male)",
+    "correct": 40,
+    "total": 55
+  },
+  {
+    "index": 385,
+    "name": "Wrentit",
+    "correct": 27,
+    "total": 37
+  },
+  {
+    "index": 472,
+    "name": "Black Phoebe",
+    "correct": 44,
+    "total": 60
+  },
+  {
+    "index": 531,
+    "name": "Red-winged Blackbird (Female/juvenile)",
+    "correct": 44,
+    "total": 60
+  },
+  {
+    "index": 23,
+    "name": "Black Scoter (Male)",
+    "correct": 14,
+    "total": 19
+  },
+  {
+    "index": 204,
+    "name": "Black-legged Kittiwake (Immature)",
+    "correct": 14,
+    "total": 19
+  },
+  {
+    "index": 76,
+    "name": "Pigeon Guillemot (Breeding)",
+    "correct": 31,
+    "total": 42
+  },
+  {
+    "index": 409,
+    "name": "Prothonotary Warbler",
+    "correct": 34,
+    "total": 46
+  },
+  {
+    "index": 294,
+    "name": "Summer Tanager (Adult Male)",
+    "correct": 37,
+    "total": 50
+  },
+  {
+    "index": 183,
+    "name": "Barred Owl",
+    "correct": 45,
+    "total": 60
+  },
+  {
+    "index": 336,
+    "name": "White-winged Crossbill (Adult Male)",
+    "correct": 15,
+    "total": 20
+  },
+  {
+    "index": 408,
+    "name": "Black-and-white Warbler",
+    "correct": 45,
+    "total": 60
+  },
+  {
+    "index": 331,
+    "name": "Pine Grosbeak (Adult Male)",
+    "correct": 25,
+    "total": 33
+  },
+  {
+    "index": 407,
+    "name": "Blue-winged Warbler",
+    "correct": 29,
+    "total": 38
+  },
+  {
+    "index": 156,
+    "name": "Ruddy Turnstone",
+    "correct": 42,
+    "total": 55
+  },
+  {
+    "index": 203,
+    "name": "Pigeon Guillemot (Nonbreeding, juvenile)",
+    "correct": 13,
+    "total": 17
+  },
+  {
+    "index": 144,
+    "name": "Killdeer",
+    "correct": 46,
+    "total": 60
+  },
+  {
+    "index": 155,
+    "name": "Marbled Godwit",
+    "correct": 46,
+    "total": 60
+  },
+  {
+    "index": 7,
+    "name": "Gadwall (Breeding male)",
+    "correct": 43,
+    "total": 56
+  },
+  {
+    "index": 255,
+    "name": "Yellow-crowned Night-Heron (Immature)",
+    "correct": 30,
+    "total": 39
+  },
+  {
+    "index": 497,
+    "name": "Mexican Jay",
+    "correct": 20,
+    "total": 26
+  },
+  {
+    "index": 103,
+    "name": "Common Eider (Female/juvenile)",
+    "correct": 17,
+    "total": 22
+  },
+  {
+    "index": 358,
+    "name": "Chestnut-backed Chickadee",
+    "correct": 42,
+    "total": 54
+  },
+  {
+    "index": 378,
+    "name": "Winter Wren",
+    "correct": 42,
+    "total": 54
+  },
+  {
+    "index": 438,
+    "name": "American Tree Sparrow",
+    "correct": 46,
+    "total": 59
+  },
+  {
+    "index": 399,
+    "name": "California Thrasher",
+    "correct": 25,
+    "total": 32
+  },
+  {
+    "index": 11,
+    "name": "Cinnamon Teal (Male)",
+    "correct": 43,
+    "total": 55
+  },
+  {
+    "index": 125,
+    "name": "Green Heron",
+    "correct": 47,
+    "total": 60
+  },
+  {
+    "index": 504,
+    "name": "American Robin (Juvenile)",
+    "correct": 47,
+    "total": 60
+  },
+  {
+    "index": 196,
+    "name": "Red-breasted Sapsucker",
+    "correct": 33,
+    "total": 42
+  },
+  {
+    "index": 238,
+    "name": "Common Merganser (Female/immature male)",
+    "correct": 33,
+    "total": 42
+  },
+  {
+    "index": 242,
+    "name": "Ring-necked Pheasant (Female/juvenile)",
+    "correct": 11,
+    "total": 14
+  },
+  {
+    "index": 499,
+    "name": "Black-billed Magpie",
+    "correct": 30,
+    "total": 38
+  },
+  {
+    "index": 315,
+    "name": "Western Tanager (Breeding Male)",
+    "correct": 42,
+    "total": 53
+  },
+  {
+    "index": 272,
+    "name": "Dunlin (Nonbreeding/juvenile)",
+    "correct": 46,
+    "total": 58
+  },
+  {
+    "index": 371,
+    "name": "Brown Creeper",
+    "correct": 46,
+    "total": 58
+  },
+  {
+    "index": 146,
+    "name": "Black Oystercatcher",
+    "correct": 39,
+    "total": 49
+  },
+  {
+    "index": 254,
+    "name": "Black-crowned Night-Heron (Immature)",
+    "correct": 43,
+    "total": 54
+  },
+  {
+    "index": 322,
+    "name": "Painted Bunting (Adult Male)",
+    "correct": 47,
+    "total": 59
+  },
+  {
+    "index": 166,
+    "name": "Band-tailed Pigeon",
+    "correct": 32,
+    "total": 40
+  },
+  {
+    "index": 188,
+    "name": "White-throated Swift",
+    "correct": 32,
+    "total": 40
+  },
+  {
+    "index": 302,
+    "name": "Magnolia Warbler (Breeding male)",
+    "correct": 48,
+    "total": 60
+  },
+  {
+    "index": 356,
+    "name": "Black-capped Chickadee",
+    "correct": 48,
+    "total": 60
+  },
+  {
+    "index": 30,
+    "name": "California Quail (Male)",
+    "correct": 45,
+    "total": 56
+  },
+  {
+    "index": 498,
+    "name": "Clark's Nutcracker",
+    "correct": 37,
+    "total": 46
+  },
+  {
+    "index": 14,
+    "name": "Green-winged Teal (Male)",
+    "correct": 33,
+    "total": 41
+  },
+  {
+    "index": 330,
+    "name": "Baltimore Oriole (Adult male)",
+    "correct": 48,
+    "total": 59
+  },
+  {
+    "index": 403,
+    "name": "Cedar Waxwing",
+    "correct": 44,
+    "total": 54
+  },
+  {
+    "index": 2,
+    "name": "Ruddy Duck (Breeding male)",
+    "correct": 31,
+    "total": 38
+  },
+  {
+    "index": 248,
+    "name": "Eared Grebe (Nonbreeding/juvenile)",
+    "correct": 31,
+    "total": 38
+  },
+  {
+    "index": 312,
+    "name": "Dark-eyed Junco (Oregon)",
+    "correct": 40,
+    "total": 49
+  },
+  {
+    "index": 44,
+    "name": "Black-crowned Night-Heron (Adult)",
+    "correct": 49,
+    "total": 60
+  },
+  {
+    "index": 189,
+    "name": "Belted Kingfisher",
+    "correct": 49,
+    "total": 60
+  },
+  {
+    "index": 301,
+    "name": "American Redstart (Adult Male)",
+    "correct": 49,
+    "total": 60
+  },
+  {
+    "index": 256,
+    "name": "White Ibis (Immature)",
+    "correct": 27,
+    "total": 33
+  },
+  {
+    "index": 118,
+    "name": "American White Pelican",
+    "correct": 23,
+    "total": 28
+  },
+  {
+    "index": 158,
+    "name": "Surfbird",
+    "correct": 33,
+    "total": 40
+  },
+  {
+    "index": 1,
+    "name": "Long-tailed Duck (Winter male)",
+    "correct": 25,
+    "total": 30
+  },
+  {
+    "index": 109,
+    "name": "Wild Turkey",
+    "correct": 50,
+    "total": 60
+  },
+  {
+    "index": 466,
+    "name": "Pine Siskin",
+    "correct": 50,
+    "total": 60
+  },
+  {
+    "index": 523,
+    "name": "Northern Cardinal (Female/Juvenile)",
+    "correct": 50,
+    "total": 60
+  },
+  {
+    "index": 325,
+    "name": "Yellow-headed Blackbird (Adult Male)",
+    "correct": 41,
+    "total": 49
+  },
+  {
+    "index": 360,
+    "name": "Bridled Titmouse",
+    "correct": 26,
+    "total": 31
+  },
+  {
+    "index": 307,
+    "name": "Lark Bunting (Breeding male)",
+    "correct": 16,
+    "total": 19
+  },
+  {
+    "index": 318,
+    "name": "Black-headed Grosbeak (Adult Male)",
+    "correct": 49,
+    "total": 58
+  },
+  {
+    "index": 306,
+    "name": "Black-throated Blue Warbler (Adult Male)",
+    "correct": 50,
+    "total": 59
+  },
+  {
+    "index": 180,
+    "name": "Snowy Owl",
+    "correct": 39,
+    "total": 46
+  },
+  {
+    "index": 9,
+    "name": "Mallard (Breeding male)",
+    "correct": 51,
+    "total": 60
+  },
+  {
+    "index": 42,
+    "name": "Little Blue Heron (Adult)",
+    "correct": 51,
+    "total": 60
+  },
+  {
+    "index": 55,
+    "name": "American Kestrel (Adult male)",
+    "correct": 51,
+    "total": 60
+  },
+  {
+    "index": 141,
+    "name": "American Coot",
+    "correct": 51,
+    "total": 60
+  },
+  {
+    "index": 199,
+    "name": "Downy Woodpecker",
+    "correct": 51,
+    "total": 60
+  },
+  {
+    "index": 400,
+    "name": "European Starling (Nonbreeding Adult)",
+    "correct": 51,
+    "total": 60
+  },
+  {
+    "index": 494,
+    "name": "Blue Jay",
+    "correct": 51,
+    "total": 60
+  },
+  {
+    "index": 10,
+    "name": "Blue-winged Teal  (Male)",
+    "correct": 36,
+    "total": 42
+  },
+  {
+    "index": 171,
+    "name": "Common Ground-Dove",
+    "correct": 30,
+    "total": 35
+  },
+  {
+    "index": 269,
+    "name": "Black-bellied Plover (Nonbreeding/juvenile)",
+    "correct": 36,
+    "total": 42
+  },
+  {
+    "index": 445,
+    "name": "Fox Sparrow (Sooty)",
+    "correct": 37,
+    "total": 43
+  },
+  {
+    "index": 0,
+    "name": "Common Eider (Adult male)",
+    "correct": 25,
+    "total": 29
+  },
+  {
+    "index": 17,
+    "name": "Ring-necked Duck (Breeding male)",
+    "correct": 38,
+    "total": 44
+  },
+  {
+    "index": 493,
+    "name": "Steller's Jay",
+    "correct": 52,
+    "total": 60
+  },
+  {
+    "index": 215,
+    "name": "Ross's Goose",
+    "correct": 20,
+    "total": 23
+  },
+  {
+    "index": 247,
+    "name": "Red-necked Grebe (Nonbreeding/juvenile)",
+    "correct": 27,
+    "total": 31
+  },
+  {
+    "index": 32,
+    "name": "Ring-necked Pheasant (Male)",
+    "correct": 41,
+    "total": 47
+  },
+  {
+    "index": 270,
+    "name": "Spotted Sandpiper (Nonbreeding/juvenile)",
+    "correct": 41,
+    "total": 47
+  },
+  {
+    "index": 394,
+    "name": "Varied Thrush",
+    "correct": 49,
+    "total": 56
+  },
+  {
+    "index": 29,
+    "name": "Red-breasted Merganser (Breeding male)",
+    "correct": 36,
+    "total": 41
+  },
+  {
+    "index": 142,
+    "name": "Sandhill Crane",
+    "correct": 22,
+    "total": 25
+  },
+  {
+    "index": 38,
+    "name": "Eared Grebe (Breeding)",
+    "correct": 37,
+    "total": 42
+  },
+  {
+    "index": 321,
+    "name": "Indigo Bunting (Adult Male)",
+    "correct": 53,
+    "total": 60
+  },
+  {
+    "index": 339,
+    "name": "Evening Grosbeak (Adult Male)",
+    "correct": 53,
+    "total": 60
+  },
+  {
+    "index": 62,
+    "name": "Dunlin (Breeding)",
+    "correct": 31,
+    "total": 35
+  },
+  {
+    "index": 130,
+    "name": "Turkey Vulture",
+    "correct": 53,
+    "total": 59
+  },
+  {
+    "index": 34,
+    "name": "Pacific Loon (Breeding)",
+    "correct": 18,
+    "total": 20
+  },
+  {
+    "index": 317,
+    "name": "Rose-breasted Grosbeak (Adult Male)",
+    "correct": 54,
+    "total": 60
+  },
+  {
+    "index": 295,
+    "name": "Orchard Oriole (Adult Male)",
+    "correct": 38,
+    "total": 42
+  },
+  {
+    "index": 27,
+    "name": "Hooded Merganser (Breeding male)",
+    "correct": 48,
+    "total": 53
+  },
+  {
+    "index": 119,
+    "name": "Brown Pelican",
+    "correct": 31,
+    "total": 34
+  },
+  {
+    "index": 46,
+    "name": "White Ibis (Adult)",
+    "correct": 53,
+    "total": 58
+  },
+  {
+    "index": 157,
+    "name": "Black Turnstone",
+    "correct": 43,
+    "total": 47
+  },
+  {
+    "index": 6,
+    "name": "Wood Duck (Breeding male)",
+    "correct": 55,
+    "total": 60
+  },
+  {
+    "index": 162,
+    "name": "Short-billed Dowitcher",
+    "correct": 55,
+    "total": 60
+  },
+  {
+    "index": 170,
+    "name": "Inca Dove",
+    "correct": 46,
+    "total": 50
+  },
+  {
+    "index": 60,
+    "name": "Spotted Sandpiper (Breeding)",
+    "correct": 47,
+    "total": 51
+  },
+  {
+    "index": 143,
+    "name": "Semipalmated Plover",
+    "correct": 50,
+    "total": 54
+  },
+  {
+    "index": 148,
+    "name": "American Avocet",
+    "correct": 50,
+    "total": 54
+  },
+  {
+    "index": 20,
+    "name": "Harlequin Duck (Male)",
+    "correct": 40,
+    "total": 43
+  },
+  {
+    "index": 47,
+    "name": "Bald Eagle (Adult, subadult)",
+    "correct": 56,
+    "total": 60
+  },
+  {
+    "index": 164,
+    "name": "American Woodcock",
+    "correct": 28,
+    "total": 30
+  },
+  {
+    "index": 338,
+    "name": "American Goldfinch (Breeding Male)",
+    "correct": 56,
+    "total": 60
+  },
+  {
+    "index": 179,
+    "name": "Great Horned Owl",
+    "correct": 43,
+    "total": 46
+  },
+  {
+    "index": 64,
+    "name": "Broad-billed Hummingbird (Adult Male)",
+    "correct": 46,
+    "total": 49
+  },
+  {
+    "index": 145,
+    "name": "American Oystercatcher",
+    "correct": 46,
+    "total": 49
+  },
+  {
+    "index": 241,
+    "name": "Gambel's Quail (Female/juvenile)",
+    "correct": 16,
+    "total": 17
+  },
+  {
+    "index": 506,
+    "name": "Snow Bunting (Nonbreeding)",
+    "correct": 49,
+    "total": 52
+  },
+  {
+    "index": 59,
+    "name": "Black-bellied Plover (Breeding)",
+    "correct": 33,
+    "total": 35
+  },
+  {
+    "index": 57,
+    "name": "Purple Gallinule (Adult)",
+    "correct": 38,
+    "total": 40
+  },
+  {
+    "index": 108,
+    "name": "Ruffed Grouse",
+    "correct": 38,
+    "total": 40
+  },
+  {
+    "index": 213,
+    "name": "Black-bellied Whistling-Duck",
+    "correct": 19,
+    "total": 20
+  },
+  {
+    "index": 334,
+    "name": "House Finch (Adult Male)",
+    "correct": 57,
+    "total": 60
+  },
+  {
+    "index": 182,
+    "name": "Burrowing Owl",
+    "correct": 41,
+    "total": 43
+  },
+  {
+    "index": 373,
+    "name": "Canyon Wren",
+    "correct": 25,
+    "total": 26
+  },
+  {
+    "index": 341,
+    "name": "Vermilion Flycatcher (Adult male)",
+    "correct": 51,
+    "total": 53
+  },
+  {
+    "index": 172,
+    "name": "Monk Parakeet",
+    "correct": 27,
+    "total": 28
+  },
+  {
+    "index": 190,
+    "name": "Acorn Woodpecker",
+    "correct": 56,
+    "total": 58
+  },
+  {
+    "index": 73,
+    "name": "Red-headed Woodpecker (Adult)",
+    "correct": 57,
+    "total": 59
+  },
+  {
+    "index": 31,
+    "name": "Gambel's Quail (Male)",
+    "correct": 34,
+    "total": 35
+  },
+  {
+    "index": 184,
+    "name": "Northern Saw-whet Owl",
+    "correct": 44,
+    "total": 45
+  },
+  {
+    "index": 58,
+    "name": "Common Gallinule (Adult)",
+    "correct": 48,
+    "total": 49
+  },
+  {
+    "index": 297,
+    "name": "American Robin (Adult)",
+    "correct": 58,
+    "total": 59
+  },
+  {
+    "index": 107,
+    "name": "Northern Bobwhite",
+    "correct": 32,
+    "total": 32
+  },
+  {
+    "index": 128,
+    "name": "Roseate Spoonbill",
+    "correct": 29,
+    "total": 29
+  },
+  {
+    "index": 132,
+    "name": "Swallow-tailed Kite",
+    "correct": 29,
+    "total": 29
+  },
+  {
+    "index": 147,
+    "name": "Black-necked Stilt",
+    "correct": 33,
+    "total": 33
+  },
+  {
+    "index": 175,
+    "name": "Greater Roadrunner",
+    "correct": 34,
+    "total": 34
+  },
+  {
+    "index": 382,
+    "name": "American Dipper",
+    "correct": 31,
+    "total": 31
+  }
+]
