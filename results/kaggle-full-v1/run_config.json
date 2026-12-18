@@ -1,0 +1,40 @@
+{
+  "dataset_path": "/kaggle/input/datasets/shrutidoshi94/nabirds/nabirds",
+  "output_dir": "/kaggle/working/nabirds-run",
+  "recipe": "layer3-layer4-head",
+  "epochs": 30,
+  "batch_size": 32,
+  "workers": 4,
+  "seed": 42,
+  "lr": 0.0001,
+  "device": "cuda",
+  "smoke": false,
+  "no_pretrained": false,
+  "torch_version": "2.11.0+cu130",
+  "max_batches_per_split": null,
+  "split_sizes": {
+    "train": 21536,
+    "validation": 2393,
+    "test": 24633
+  },
+  "num_classes": 555,
+  "initial_weights": "IMAGENET1K_V1",
+  "trainable_modules": [
+    "layer3",
+    "layer4",
+    "fc"
+  ],
+  "lr_multipliers": {
+    "layer3": 0.1,
+    "layer4": 0.5,
+    "fc": 1.0
+  },
+  "frozen_batchnorm": "eval",
+  "val_fraction": 0.1,
+  "warmup_epochs": 2,
+  "patience": 3,
+  "loss_min_delta": 0.0001,
+  "mixup_alpha": 0.2,
+  "label_smoothing": 0.1,
+  "weight_decay": 0.0001
+}

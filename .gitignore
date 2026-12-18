@@ -6,3 +6,6 @@ __pycache__/
 
 # Optional: uncomment if weights are hosted elsewhere (GitHub file limit is 100MB)
 # models/*.pth
+
+# Local Kaggle downloads
+/runs/

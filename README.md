@@ -1,129 +1,61 @@
-# nabirds-resnet50
+# How well can a model identify birds from photos?
 
-Fine-grained **NABirds** species classification with a fine-tuned **ResNet-50** (PyTorch), plus Grad-CAM interpretability.
+This is a **fine-grained image classification** project. I used **NABirds**, a dataset from the Cornell Lab of Ornithology, to identify birds across **555 categories**, including labels that distinguish sex or plumage. Each image was cropped around the bird using the dataset's annotations.
 
-Course project: **SCU — Data Analytics with Python**.
+I used **transfer learning** by starting with ResNet-50 pretrained on ImageNet, then **fine-tuned** selected parts of the model on the bird photos. Updating two late feature blocks plus the final classifier gave the best result. On 24,633 test images, it reached **80.29% top-1 accuracy** (the first guess was correct) and **96.40% top-5 accuracy** (the correct answer was among its first five guesses).
 
-[![Open in Kaggle](https://img.shields.io/badge/Kaggle-Open%20Notebook-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/code/shrutidoshi94/nabirdsnotebook)
+## What we tested
 
-> Training requires a GPU. This repo ships the **notebook logic** plus (after you upload them) **saved metrics, plots, and weights** so others can inspect results without re-running a long training job.
+Each linked Jupyter notebook contains its saved results and the code to reproduce the experiment locally or on Kaggle. The experiments below show the progression from using ResNet-50's pretrained features to fine-tuning one or two of its last stages. These stages are groups of layers near the end of the model. The **classifier head** converts their features into scores for the 555 bird categories. A **frozen** stage keeps its pretrained weights fixed.
 
-## Dataset & credits
+| Experiment | Epochs | Best validation top-1 | Test top-1 | Test top-5 | Evidence notebook |
+|---|---:|---:|---:|---:|---|
+| Keep all ResNet-50 feature layers frozen and train a new classifier head | 8 | 50.69% | — | — | [Baseline results and accuracy curve](notebooks/classifier-only-baseline.ipynb) |
+| Unfreeze the last two stages and train the head | 20 | 73.51% | 68.59% | 91.10% | [Results, curves, and saved heatmaps](notebooks/earlier-20-epoch.ipynb) |
+| Unfreeze the last stage and train the head | 30 | 81.74% | 78.55% | 95.79% | [Results and learning curves](notebooks/kaggle-layer4-v1.ipynb) |
+| Unfreeze the last two stages and train the head | 30 | **83.83%** | **80.29%** | **96.40%** | [Results and learning curves](notebooks/kaggle-full-v1.ipynb) |
 
-This project uses the **[NABirds](https://dl.allaboutbirds.org/nabirds)** dataset from the **[Cornell Lab of Ornithology](https://www.birds.cornell.edu/home/)**.
+The 30-epoch **last-stage** and **last-two-stage matched** runs used the same seed, data splits, and training schedule. Unfreezing the additional stage improved test top-1 by **1.74 percentage points** in that comparison. The other runs used different recipes or schedules. The classifier-only baseline reports validation accuracy.
 
-NABirds is a collaborative effort among the Cornell Lab of Ornithology, Cornell Tech, Caltech, Brigham Young University, and thousands of contributing photographers and visitors to [All About Birds](https://www.allaboutbirds.org/).
+Both matched runs used **21,536 training images** to update the model, **2,393 validation images** to select the best checkpoint (saved model weights), and **24,633 official test images** to measure final accuracy. The notebooks show **learning curves** for training and validation. In both runs, validation accuracy leveled off below accuracy on a clean sample of training images. That difference is the **generalization gap**. The curves alone cannot rule out overfitting or underfitting.
 
-**Acknowledgment (per Cornell Lab terms of use):**
+**Grad-CAM** heatmaps show which regions of a cropped photo supported a prediction. The notebooks show examples from the easiest and hardest categories where checkpoint or heatmap evidence is available. A separate evaluation of both saved 30-epoch checkpoints reproduced their reported top-1 and top-5 accuracy exactly. [Verification job (private Kaggle output)](https://www.kaggle.com/code/shrutidoshi94/nabirds-checkpoint-analysis/output)
 
-> Data provided by the Cornell Lab of Ornithology, with thanks to photographers and contributors of crowdsourced data at AllAboutBirds.org/Labs. This material is based upon work supported by the National Science Foundation under Grant No. 1010818.
+<details>
+<summary>Reproduce training</summary>
 
-**Paper:** Grant Van Horn et al., *[Building a Bird Recognition App and Large Scale Dataset With Citizen Scientists](https://openaccess.thecvf.com/content_cvpr_2015/papers/Horn_Building_a_Bird_2015_CVPR_paper.pdf)*, CVPR 2015.
+## Train from the command line
 
-Dataset page: https://dl.allaboutbirds.org/nabirds
+The [training script](kaggle/train.py) uses the notebook's seeded split, cropped inputs, and fine-tuning recipe. All three settings share the same training and evaluation pipeline. Choose `--recipe head-only`, `--recipe layer4-head`, or `--recipe layer3-layer4-head` (default). Frozen BatchNorm layers keep their pretrained running statistics. The head-only setting uses the shared recipe and is a separate experiment from the notebook's eight-epoch baseline.
 
-## Results & performance
+From an environment with Python and the training dependencies:
 
-Because training needs a GPU, the proof of a successful run lives in committed artifacts under `results/`, `images/`, and `models/` (exported from Kaggle Output).
-
-### Model metrics
-
-<!-- After your Kaggle run, copy numbers from results/final_test_metrics.json -->
-
-| Metric | Value |
-|---|---|
-| Test top-1 | _TBD — run on Kaggle, then paste from `results/final_test_metrics.json`_ |
-| Test top-5 | _TBD_ |
-| Best validation top-1 | _TBD_ |
-| Test loss | _TBD_ |
-
-Raw metrics file (once uploaded): [`results/final_test_metrics.json`](results/final_test_metrics.json)
-
-### Training curves
-
-![Loss and accuracy](images/loss_and_accuracy.png)
-
-### Data snapshots
-
-| Class distribution | Sample training crops |
-|---|---|
-| ![Class distribution](images/class_distribution.png) | ![Sample images](images/sample_training_images.png) |
-
-### Grad-CAM
-
-| Hardest classes | Easiest classes |
-|---|---|
-| ![Grad-CAM hardest](images/gradcam_hardest.png) | ![Grad-CAM easiest](images/gradcam_easiest.png) |
-
-### Trained weights
-
-Best validation checkpoint: [`models/best_model.pth`](models/best_model.pth)
-
-Load without retraining:
-
-```python
-import torch
-from torchvision import models
-import torch.nn as nn
-
-num_classes = 555  # NABirds leaf classes used in the notebook
-model = models.resnet50(weights=None)
-model.fc = nn.Sequential(nn.Dropout(p=0.3), nn.Linear(model.fc.in_features, num_classes))
-model.load_state_dict(torch.load("models/best_model.pth", map_location="cpu", weights_only=True))
-model.eval()
+```sh
+python -m pip install torch torchvision pandas numpy Pillow scikit-learn
+python kaggle/train.py --dataset-path /path/to/nabirds --output-dir runs/smoke --smoke
+python kaggle/train.py --dataset-path /path/to/nabirds --output-dir runs/main
 ```
 
-> ResNet-50 weights are ~100MB. If GitHub rejects the upload, use [Git LFS](https://git-lfs.com/) or host the file on Kaggle/Hugging Face and link it here.
+Smoke mode runs one epoch with up to four batches per split and checks the full artifact flow. Its metrics are for debugging. Add `--no-pretrained` for an offline smoke test when the ImageNet weights are unavailable. Each run requires a new output directory and writes its configuration, ordered class ID/name map, training history, final test metrics, and best checkpoint together.
 
-## Repository layout
+### Submit a private GPU script job
 
-| Path | Purpose |
-|---|---|
-| [`nabirdsnotebook.ipynb`](nabirdsnotebook.ipynb) | Full training + evaluation + Grad-CAM pipeline |
-| [`images/`](images/) | Saved plots for the README |
-| [`models/`](models/) | `best_model.pth` |
-| [`results/`](results/) | `final_test_metrics.json`, history CSV, per-class CSV |
+The [Kaggle metadata](kaggle/kernel-metadata.json) stages a new private job under `shrutidoshi94/nabirds-resnet50-train` and attaches `shrutidoshi94/nabirds`. The script uses the existing notebook's dataset path, with a fallback for Kaggle's shorter mount path, and writes to `/kaggle/working/nabirds-run`. If submitting from a different account, update the owner in the job ID and ensure that account has access to the attached dataset.
 
-## How to run on Kaggle
+Install the [Kaggle CLI](https://github.com/Kaggle/kaggle-cli/blob/main/docs/README.md) and sign in locally with `kaggle auth login` before the first push. The push starts the job, and the initial version defaults to smoke mode.
 
-1. Make a **public** Kaggle notebook (GPU recommended) and paste / sync this notebook.
-2. Attach NABirds so it mounts at:
+```sh
+kaggle kernels push -p kaggle
+kaggle kernels status shrutidoshi94/nabirds-resnet50-train
+kaggle kernels output shrutidoshi94/nabirds-resnet50-train -p runs/kaggle-smoke
+```
 
-   `DATASET_PATH = "/kaggle/input/datasets/shrutidoshi94/nabirds/nabirds"`
+After checking the smoke outputs, copy `kaggle/` to a separate staging folder and set `KAGGLE_SMOKE = False` in its `train.py`. Push that folder to run the full 30-epoch recipe, then download the outputs to a new destination. No sign-in is needed to use the training script with local data.
 
-   Adjust if your mount path differs.
-3. **Run All**. Artifacts are written under `/kaggle/working/images`, `models`, and `results`.
-4. In the right-hand **Output** sidebar, download those three folders into this GitHub repo (same names).
-5. Fill in the metrics table above from `results/final_test_metrics.json`.
-6. Paste your public notebook URL into the Kaggle badge at the top of this README.
-7. To force a retrain on Kaggle, delete `models/best_model.pth` and re-run the training cells.
+</details>
 
-## Evaluation protocol
+## Dataset and credits
 
-| Split | Role |
-|---|---|
-| Train | Model updates (official NABirds train, minus val) |
-| Validation | Checkpoint selection + early stopping |
-| Test | Final reported accuracy only (never used to pick checkpoints) |
+Course project for Santa Clara University's **Data Analytics with Python**. NABirds comes from the [Cornell Lab of Ornithology](https://www.birds.cornell.edu/home/) and its collaborators. See the [dataset page](https://dl.allaboutbirds.org/nabirds) and Van Horn et al., [*Building a Bird Recognition App and Large Scale Dataset With Citizen Scientists*](https://openaccess.thecvf.com/content_cvpr_2015/papers/Horn_Building_a_Bird_2015_CVPR_paper.pdf), CVPR 2015.
 
-Images are cropped to the provided NABirds bounding boxes before transforms. That matches common NABirds practice but is easier than whole-image classification.
-
-## Key hyperparameters
-
-Defaults from the Configuration cell:
-
-- `NUM_EPOCHS = 20`
-- `VAL_FRACTION = 0.1`
-- `EARLY_STOPPING_PATIENCE = 5`
-- `BATCH_SIZE = 32`
-- `LR = 1e-4`
-- `IMG_SIZE = 224`
-- `SEED = 42`
-
-## Requirements
-
-- Python 3.10+ recommended
-- `torch`, `torchvision`, `pandas`, `numpy`, `Pillow`, `matplotlib`, `scikit-learn`
-- Jupyter / Kaggle notebook runtime
-
-On Kaggle these packages are typically already available.
+> Data provided by the Cornell Lab of Ornithology, with thanks to photographers and contributors of crowdsourced data at AllAboutBirds.org/Labs. This material is based upon work supported by the National Science Foundation under Grant No. 1010818.
