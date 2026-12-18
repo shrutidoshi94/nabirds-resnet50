@@ -23,7 +23,7 @@ Both matched runs used **21,536 training images** to update the model, **2,393 v
 
 ## Download experiment outputs
 
-Each row links to the Kaggle output page. Private runs require access to the owning Kaggle account. The files download into the indicated `runs/` folders, which Git ignores so checkpoints stay out of this repository. The notebooks and [exported figures](assets/) are available directly in the repo.
+Each row links to the Kaggle output page. Private runs require access to the owning Kaggle account. The files download into the indicated `runs/` folders, which Git ignores so checkpoints stay out of this repository. The notebooks and [exported figures](assets/) are available directly in the repo. The [original high-resolution PNG exports](https://github.com/shrutidoshi94/nabirds-resnet50/tree/c45c57d/images) are preserved in Git history.
 
 | Run | Kaggle outputs | Local download folder | Contents |
 |---|---|---|---|
