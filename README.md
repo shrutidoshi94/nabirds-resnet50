@@ -21,6 +21,28 @@ Both matched runs used **21,536 training images** to update the model, **2,393 v
 
 **Grad-CAM** heatmaps show which regions of a cropped photo supported a prediction. Each notebook shows examples from the easiest and hardest categories. The [exported figures](assets/) include the learning curves and Grad-CAM grids for all four experiments. The classifier-only heatmaps come from a fresh run of the original eight-epoch recipe; the table retains the archived baseline result. A separate evaluation of both saved 30-epoch checkpoints reproduced their reported top-1 and top-5 accuracy exactly. [Verification job (private Kaggle output)](https://www.kaggle.com/code/shrutidoshi94/nabirds-checkpoint-analysis/output)
 
+## Download experiment outputs
+
+Each row links to the Kaggle output page. Private runs require access to the owning Kaggle account. The files download into the indicated `runs/` folders, which Git ignores so checkpoints stay out of this repository. The notebooks and [exported figures](assets/) are available directly in the repo.
+
+| Run | Kaggle outputs | Local download folder | Contents |
+|---|---|---|---|
+| One-epoch smoke test | [Output files](https://www.kaggle.com/code/shrutidoshi94/nabirds-resnet50-train/output) | `runs/nabirds-resnet50-train/` | Checkpoint, label map, configuration, history, test-subset metrics, and log |
+| Two-stage fine-tuning, 30 epochs | [Output files](https://www.kaggle.com/code/shrutidoshi94/nabirds-resnet50-full/output) | `runs/nabirds-resnet50-full/` | Checkpoint, label map, configuration, history, official test metrics, and log |
+| One-stage fine-tuning, 30 epochs | [Output files](https://www.kaggle.com/code/shrutidoshi94/nabirds-resnet50-layer4/output) | `runs/nabirds-resnet50-layer4/` | Checkpoint, label map, configuration, history, official test metrics, and log |
+| Classifier-only reproduction | [Output files](https://www.kaggle.com/code/shrutidoshi94/nabirds-classifier-gradcam/output) | `runs/nabirds-classifier-gradcam/` | Checkpoint, official test metrics, per-class accuracy, heatmaps, and log |
+| Checkpoint re-evaluation | [Output files](https://www.kaggle.com/code/shrutidoshi94/nabirds-checkpoint-analysis/output) | `runs/nabirds-checkpoint-analysis/` | Recomputed accuracy, per-class results, heatmaps, and log for both 30-epoch checkpoints |
+| Original Kaggle notebook | [Output files](https://www.kaggle.com/code/shrutidoshi94/nabirdsnotebook/output) | `runs/nabirdsnotebook/` | Current notebook run’s two checkpoints, metrics, history, confusion pairs, images, and log |
+
+
+To download a run from the command line, sign in to Kaggle and run:
+
+```sh
+kaggle kernels output shrutidoshi94/nabirds-resnet50-full -p runs/nabirds-resnet50-full
+```
+
+Replace the run name with the one from the table. The [archived 20-epoch export](notebooks/earlier-20-epoch.ipynb) remains in the repository. The original notebook’s current Kaggle output is from its later 30-epoch version.
+
 <details>
 <summary>Reproduce training</summary>
 
