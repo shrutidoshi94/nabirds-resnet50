@@ -4,6 +4,29 @@ This is a **fine-grained image classification** project. I used **NABirds**, a d
 
 I used **transfer learning** by starting with ResNet-50 pretrained on ImageNet, then **fine-tuned** selected parts of the model on the bird photos. Updating two late feature blocks plus the final classifier gave the best result. On 24,633 test images, it reached **80.29% top-1 accuracy** (the first guess was correct) and **96.40% top-5 accuracy** (the correct answer was among its first five guesses).
 
+![Original pixel-art bird flying over a desert runner track](assets/demo/pixel-bird.gif)
+
+## What I built
+
+I built a PyTorch training pipeline with a held-out test set, compared how much of ResNet-50 to fine-tune, and independently checked the saved checkpoints. The matched 30-epoch comparison found that training one additional stage improved test top-1 by **1.74 percentage points**.
+
+## Try a prediction on CPU
+
+```sh
+python -m pip install torch torchvision pandas numpy Pillow scikit-learn
+python kaggle/predict.py assets/demo/prairie-falcon.jpg
+```
+
+The included NABirds training example is already cropped around the bird. It demonstrates the prediction workflow. On CPU, the first three of five predictions were:
+
+```text
+1. Prairie Falcon (91.5%)
+2. Swainson's Hawk (Immature) (3.6%)
+3. Red-tailed Hawk (Light morph immature) (1.8%)
+```
+
+The script expects a bird crop and prints model scores. It does not locate the bird in a full image.
+
 ## What we tested
 
 Each linked Jupyter notebook contains its saved results and the code to reproduce the experiment locally or on Kaggle. The experiments below show the progression from using ResNet-50's pretrained features to fine-tuning one or two of its last stages. These stages are groups of layers near the end of the model. The **classifier head** converts their features into scores for the 555 bird categories. A **frozen** stage keeps its pretrained weights fixed.
@@ -21,11 +44,18 @@ Both matched runs used **21,536 training images** to update the model, **2,393 v
 
 **Grad-CAM** heatmaps show which regions of a cropped photo supported a prediction. Each notebook shows examples from the easiest and hardest categories. The [exported figures](assets/) include the learning curves and Grad-CAM grids for all four experiments. Separate evaluations reproduced the reported top-1 and top-5 for the two matched 30-epoch runs and the 20-epoch classifier-only run. [30-epoch verification](https://www.kaggle.com/code/shrutidoshi94/nabirds-checkpoint-analysis/output) · [20-epoch classifier verification](https://www.kaggle.com/code/shrutidoshi94/nabirds-head-only-20-analysis/output)
 
-## Download experiment outputs
+## Where the model struggled
+
+In the earlier 30-epoch notebook analysis, categories with **10 or fewer training images** averaged **52.6% per-class test accuracy**, compared with **78.4%** for categories with more training images. That's a **25.9-point gap**. Each category counts equally in these averages. The result shows an association between training coverage and accuracy in this run. [Original error analysis, section 12](nabirdsnotebook.ipynb)
+
+![Training and validation curves for the best 30-epoch model](assets/kaggle-full-v1/loss_and_accuracy.png)
+
+<details>
+<summary>Download experiment outputs and checkpoints</summary>
 
 The [models folder](models/) contains one ResNet-50 checkpoint for each of the four experiments in the table. Its index documents the source of each file.
 
-Each row links to the Kaggle output page. Private runs require access to the owning Kaggle account. The files download into the indicated `runs/` folders, which Git ignores so checkpoints stay out of this repository. The notebooks and [exported figures](assets/) are available directly in the repo. The [original high-resolution PNG exports](https://github.com/shrutidoshi94/nabirds-resnet50/tree/c45c57d/images) are preserved in Git history.
+Each row links to the Kaggle output page. Private runs require access to the owning Kaggle account. The files download into the indicated `runs/` folders, which Git ignores to avoid tracking duplicate checkpoint downloads. The notebooks and [exported figures](assets/) are available directly in the repo. The [original high-resolution PNG exports](https://github.com/shrutidoshi94/nabirds-resnet50/tree/c45c57d/images) are preserved in Git history.
 
 | Run | Kaggle outputs | Local download folder | Contents |
 |---|---|---|---|
@@ -46,6 +76,8 @@ kaggle kernels output shrutidoshi94/nabirds-resnet50-full -p runs/nabirds-resnet
 ```
 
 Replace the run name with the one from the table. The [archived 20-epoch export](notebooks/earlier-20-epoch.ipynb) remains in the repository. The original notebook’s current Kaggle output is from its later 30-epoch version.
+
+</details>
 
 <details>
 <summary>Reproduce training</summary>

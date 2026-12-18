@@ -1,0 +1,2777 @@
+[
+  {
+    "index": 0,
+    "class_id": 295,
+    "name": "Common Eider (Adult male)"
+  },
+  {
+    "index": 1,
+    "class_id": 296,
+    "name": "Long-tailed Duck (Winter male)"
+  },
+  {
+    "index": 2,
+    "class_id": 297,
+    "name": "Ruddy Duck (Breeding male)"
+  },
+  {
+    "index": 3,
+    "class_id": 298,
+    "name": "Swainson's Hawk (Dark morph )"
+  },
+  {
+    "index": 4,
+    "class_id": 299,
+    "name": "Red-tailed Hawk (Light morph adult)"
+  },
+  {
+    "index": 5,
+    "class_id": 313,
+    "name": "Snow Goose (White morph)"
+  },
+  {
+    "index": 6,
+    "class_id": 314,
+    "name": "Wood Duck (Breeding male)"
+  },
+  {
+    "index": 7,
+    "class_id": 315,
+    "name": "Gadwall (Breeding male)"
+  },
+  {
+    "index": 8,
+    "class_id": 316,
+    "name": "American Wigeon (Breeding male)"
+  },
+  {
+    "index": 9,
+    "class_id": 317,
+    "name": "Mallard (Breeding male)"
+  },
+  {
+    "index": 10,
+    "class_id": 318,
+    "name": "Blue-winged Teal  (Male)"
+  },
+  {
+    "index": 11,
+    "class_id": 319,
+    "name": "Cinnamon Teal (Male)"
+  },
+  {
+    "index": 12,
+    "class_id": 320,
+    "name": "Northern Shoveler (Breeding male)"
+  },
+  {
+    "index": 13,
+    "class_id": 321,
+    "name": "Northern Pintail (Breeding male)"
+  },
+  {
+    "index": 14,
+    "class_id": 322,
+    "name": "Green-winged Teal (Male)"
+  },
+  {
+    "index": 15,
+    "class_id": 323,
+    "name": "Canvasback (Breeding male)"
+  },
+  {
+    "index": 16,
+    "class_id": 324,
+    "name": "Redhead (Breeding male)"
+  },
+  {
+    "index": 17,
+    "class_id": 325,
+    "name": "Ring-necked Duck (Breeding male)"
+  },
+  {
+    "index": 18,
+    "class_id": 326,
+    "name": "Greater Scaup (Breeding male)"
+  },
+  {
+    "index": 19,
+    "class_id": 327,
+    "name": "Lesser Scaup (Breeding male)"
+  },
+  {
+    "index": 20,
+    "class_id": 328,
+    "name": "Harlequin Duck (Male)"
+  },
+  {
+    "index": 21,
+    "class_id": 329,
+    "name": "Surf Scoter (Male)"
+  },
+  {
+    "index": 22,
+    "class_id": 330,
+    "name": "White-winged Scoter (Male)"
+  },
+  {
+    "index": 23,
+    "class_id": 331,
+    "name": "Black Scoter (Male)"
+  },
+  {
+    "index": 24,
+    "class_id": 332,
+    "name": "Bufflehead (Breeding male)"
+  },
+  {
+    "index": 25,
+    "class_id": 333,
+    "name": "Common Goldeneye (Breeding male)"
+  },
+  {
+    "index": 26,
+    "class_id": 334,
+    "name": "Barrow's Goldeneye (Breeding male)"
+  },
+  {
+    "index": 27,
+    "class_id": 335,
+    "name": "Hooded Merganser (Breeding male)"
+  },
+  {
+    "index": 28,
+    "class_id": 336,
+    "name": "Common Merganser (Breeding male)"
+  },
+  {
+    "index": 29,
+    "class_id": 337,
+    "name": "Red-breasted Merganser (Breeding male)"
+  },
+  {
+    "index": 30,
+    "class_id": 338,
+    "name": "California Quail (Male)"
+  },
+  {
+    "index": 31,
+    "class_id": 339,
+    "name": "Gambel's Quail (Male)"
+  },
+  {
+    "index": 32,
+    "class_id": 340,
+    "name": "Ring-necked Pheasant (Male)"
+  },
+  {
+    "index": 33,
+    "class_id": 341,
+    "name": "Red-throated Loon (Breeding)"
+  },
+  {
+    "index": 34,
+    "class_id": 342,
+    "name": "Pacific Loon (Breeding)"
+  },
+  {
+    "index": 35,
+    "class_id": 343,
+    "name": "Common Loon (Breeding)"
+  },
+  {
+    "index": 36,
+    "class_id": 344,
+    "name": "Horned Grebe (Breeding)"
+  },
+  {
+    "index": 37,
+    "class_id": 345,
+    "name": "Red-necked Grebe (Breeding)"
+  },
+  {
+    "index": 38,
+    "class_id": 346,
+    "name": "Eared Grebe (Breeding)"
+  },
+  {
+    "index": 39,
+    "class_id": 347,
+    "name": "Northern Gannet (Adult, Subadult)"
+  },
+  {
+    "index": 40,
+    "class_id": 348,
+    "name": "Double-crested Cormorant (Immature)"
+  },
+  {
+    "index": 41,
+    "class_id": 349,
+    "name": "Great Cormorant (Adult)"
+  },
+  {
+    "index": 42,
+    "class_id": 350,
+    "name": "Little Blue Heron (Adult)"
+  },
+  {
+    "index": 43,
+    "class_id": 351,
+    "name": "Reddish Egret (Dark morph)"
+  },
+  {
+    "index": 44,
+    "class_id": 352,
+    "name": "Black-crowned Night-Heron (Adult)"
+  },
+  {
+    "index": 45,
+    "class_id": 353,
+    "name": "Yellow-crowned Night-Heron (Adult)"
+  },
+  {
+    "index": 46,
+    "class_id": 354,
+    "name": "White Ibis (Adult)"
+  },
+  {
+    "index": 47,
+    "class_id": 355,
+    "name": "Bald Eagle (Adult, subadult)"
+  },
+  {
+    "index": 48,
+    "class_id": 356,
+    "name": "Northern Harrier (Adult male)"
+  },
+  {
+    "index": 49,
+    "class_id": 357,
+    "name": "Sharp-shinned Hawk (Adult )"
+  },
+  {
+    "index": 50,
+    "class_id": 358,
+    "name": "Cooper's Hawk (Adult)"
+  },
+  {
+    "index": 51,
+    "class_id": 359,
+    "name": "Red-shouldered Hawk (Adult )"
+  },
+  {
+    "index": 52,
+    "class_id": 360,
+    "name": "Broad-winged Hawk (Adult)"
+  },
+  {
+    "index": 53,
+    "class_id": 361,
+    "name": "Rough-legged Hawk (Dark morph)"
+  },
+  {
+    "index": 54,
+    "class_id": 362,
+    "name": "Golden Eagle (Adult)"
+  },
+  {
+    "index": 55,
+    "class_id": 363,
+    "name": "American Kestrel (Adult male)"
+  },
+  {
+    "index": 56,
+    "class_id": 364,
+    "name": "Peregrine Falcon (Adult)"
+  },
+  {
+    "index": 57,
+    "class_id": 365,
+    "name": "Purple Gallinule (Adult)"
+  },
+  {
+    "index": 58,
+    "class_id": 366,
+    "name": "Common Gallinule (Adult)"
+  },
+  {
+    "index": 59,
+    "class_id": 367,
+    "name": "Black-bellied Plover (Breeding)"
+  },
+  {
+    "index": 60,
+    "class_id": 368,
+    "name": "Spotted Sandpiper (Breeding)"
+  },
+  {
+    "index": 61,
+    "class_id": 369,
+    "name": "Sanderling (Breeding)"
+  },
+  {
+    "index": 62,
+    "class_id": 370,
+    "name": "Dunlin (Breeding)"
+  },
+  {
+    "index": 63,
+    "class_id": 371,
+    "name": "Wilson's Phalarope (Breeding)"
+  },
+  {
+    "index": 64,
+    "class_id": 372,
+    "name": "Broad-billed Hummingbird (Adult Male)"
+  },
+  {
+    "index": 65,
+    "class_id": 373,
+    "name": "Ruby-throated Hummingbird (Adult Male)"
+  },
+  {
+    "index": 66,
+    "class_id": 374,
+    "name": "Black-chinned Hummingbird (Adult Male)"
+  },
+  {
+    "index": 67,
+    "class_id": 375,
+    "name": "Anna's Hummingbird (Adult Male)"
+  },
+  {
+    "index": 68,
+    "class_id": 376,
+    "name": "Costa's Hummingbird (Adult Male)"
+  },
+  {
+    "index": 69,
+    "class_id": 377,
+    "name": "Calliope Hummingbird (Adult Male)"
+  },
+  {
+    "index": 70,
+    "class_id": 378,
+    "name": "Broad-tailed Hummingbird (Adult Male)"
+  },
+  {
+    "index": 71,
+    "class_id": 379,
+    "name": "Rufous Hummingbird (Adult Male)"
+  },
+  {
+    "index": 72,
+    "class_id": 380,
+    "name": "Allen's Hummingbird (Adult Male)"
+  },
+  {
+    "index": 73,
+    "class_id": 381,
+    "name": "Red-headed Woodpecker (Adult)"
+  },
+  {
+    "index": 74,
+    "class_id": 382,
+    "name": "Northern Flicker (Yellow-shafted)"
+  },
+  {
+    "index": 75,
+    "class_id": 392,
+    "name": "Black Guillemot (Breeding)"
+  },
+  {
+    "index": 76,
+    "class_id": 393,
+    "name": "Pigeon Guillemot (Breeding)"
+  },
+  {
+    "index": 77,
+    "class_id": 394,
+    "name": "Black-legged Kittiwake (Adult)"
+  },
+  {
+    "index": 78,
+    "class_id": 395,
+    "name": "Laughing Gull (Breeding)"
+  },
+  {
+    "index": 79,
+    "class_id": 396,
+    "name": "Heermann's Gull (Adult)"
+  },
+  {
+    "index": 80,
+    "class_id": 397,
+    "name": "Ring-billed Gull (Adult)"
+  },
+  {
+    "index": 81,
+    "class_id": 398,
+    "name": "Western Gull (Adult)"
+  },
+  {
+    "index": 82,
+    "class_id": 399,
+    "name": "California Gull (Adult)"
+  },
+  {
+    "index": 83,
+    "class_id": 400,
+    "name": "Herring Gull (Adult)"
+  },
+  {
+    "index": 84,
+    "class_id": 401,
+    "name": "Glaucous-winged Gull (Adult)"
+  },
+  {
+    "index": 85,
+    "class_id": 402,
+    "name": "Great Black-backed Gull (Adult)"
+  },
+  {
+    "index": 86,
+    "class_id": 446,
+    "name": "Bonaparte's Gull"
+  },
+  {
+    "index": 87,
+    "class_id": 447,
+    "name": "Mew Gull"
+  },
+  {
+    "index": 88,
+    "class_id": 448,
+    "name": "Caspian Tern"
+  },
+  {
+    "index": 89,
+    "class_id": 449,
+    "name": "Black Tern"
+  },
+  {
+    "index": 90,
+    "class_id": 450,
+    "name": "Common Tern"
+  },
+  {
+    "index": 91,
+    "class_id": 451,
+    "name": "Forster's Tern"
+  },
+  {
+    "index": 92,
+    "class_id": 452,
+    "name": "Royal Tern"
+  },
+  {
+    "index": 93,
+    "class_id": 453,
+    "name": "Black Skimmer"
+  },
+  {
+    "index": 94,
+    "class_id": 454,
+    "name": "Greater White-fronted Goose"
+  },
+  {
+    "index": 95,
+    "class_id": 455,
+    "name": "Brant"
+  },
+  {
+    "index": 96,
+    "class_id": 456,
+    "name": "Cackling Goose"
+  },
+  {
+    "index": 97,
+    "class_id": 457,
+    "name": "Canada Goose"
+  },
+  {
+    "index": 98,
+    "class_id": 458,
+    "name": "Mute Swan"
+  },
+  {
+    "index": 99,
+    "class_id": 459,
+    "name": "Trumpeter Swan"
+  },
+  {
+    "index": 100,
+    "class_id": 460,
+    "name": "Tundra Swan"
+  },
+  {
+    "index": 101,
+    "class_id": 461,
+    "name": "American Black Duck"
+  },
+  {
+    "index": 102,
+    "class_id": 462,
+    "name": "Mottled Duck"
+  },
+  {
+    "index": 103,
+    "class_id": 463,
+    "name": "Common Eider (Female/juvenile)"
+  },
+  {
+    "index": 104,
+    "class_id": 464,
+    "name": "Long-tailed Duck (Summer male)"
+  },
+  {
+    "index": 105,
+    "class_id": 465,
+    "name": "Ruddy Duck (Winter male)"
+  },
+  {
+    "index": 106,
+    "class_id": 466,
+    "name": "Scaled Quail"
+  },
+  {
+    "index": 107,
+    "class_id": 467,
+    "name": "Northern Bobwhite"
+  },
+  {
+    "index": 108,
+    "class_id": 468,
+    "name": "Ruffed Grouse"
+  },
+  {
+    "index": 109,
+    "class_id": 469,
+    "name": "Wild Turkey"
+  },
+  {
+    "index": 110,
+    "class_id": 470,
+    "name": "Pied-billed Grebe"
+  },
+  {
+    "index": 111,
+    "class_id": 471,
+    "name": "Western Grebe"
+  },
+  {
+    "index": 112,
+    "class_id": 472,
+    "name": "Clark's Grebe"
+  },
+  {
+    "index": 113,
+    "class_id": 473,
+    "name": "Wood Stork"
+  },
+  {
+    "index": 114,
+    "class_id": 474,
+    "name": "Brandt's Cormorant"
+  },
+  {
+    "index": 115,
+    "class_id": 475,
+    "name": "Neotropic Cormorant"
+  },
+  {
+    "index": 116,
+    "class_id": 476,
+    "name": "Pelagic Cormorant"
+  },
+  {
+    "index": 117,
+    "class_id": 477,
+    "name": "Anhinga"
+  },
+  {
+    "index": 118,
+    "class_id": 478,
+    "name": "American White Pelican"
+  },
+  {
+    "index": 119,
+    "class_id": 479,
+    "name": "Brown Pelican"
+  },
+  {
+    "index": 120,
+    "class_id": 480,
+    "name": "Great Blue Heron"
+  },
+  {
+    "index": 121,
+    "class_id": 481,
+    "name": "Great Egret"
+  },
+  {
+    "index": 122,
+    "class_id": 482,
+    "name": "Snowy Egret"
+  },
+  {
+    "index": 123,
+    "class_id": 483,
+    "name": "Tricolored Heron"
+  },
+  {
+    "index": 124,
+    "class_id": 484,
+    "name": "Cattle Egret"
+  },
+  {
+    "index": 125,
+    "class_id": 485,
+    "name": "Green Heron"
+  },
+  {
+    "index": 126,
+    "class_id": 486,
+    "name": "Glossy Ibis"
+  },
+  {
+    "index": 127,
+    "class_id": 487,
+    "name": "White-faced Ibis"
+  },
+  {
+    "index": 128,
+    "class_id": 488,
+    "name": "Roseate Spoonbill"
+  },
+  {
+    "index": 129,
+    "class_id": 489,
+    "name": "Black Vulture"
+  },
+  {
+    "index": 130,
+    "class_id": 490,
+    "name": "Turkey Vulture"
+  },
+  {
+    "index": 131,
+    "class_id": 491,
+    "name": "Osprey"
+  },
+  {
+    "index": 132,
+    "class_id": 492,
+    "name": "Swallow-tailed Kite"
+  },
+  {
+    "index": 133,
+    "class_id": 493,
+    "name": "White-tailed Kite"
+  },
+  {
+    "index": 134,
+    "class_id": 494,
+    "name": "Mississippi Kite"
+  },
+  {
+    "index": 135,
+    "class_id": 495,
+    "name": "Harris's Hawk"
+  },
+  {
+    "index": 136,
+    "class_id": 496,
+    "name": "Swainson's Hawk (Light morph )"
+  },
+  {
+    "index": 137,
+    "class_id": 497,
+    "name": "Red-tailed Hawk (Dark morph)"
+  },
+  {
+    "index": 138,
+    "class_id": 498,
+    "name": "Crested Caracara"
+  },
+  {
+    "index": 139,
+    "class_id": 499,
+    "name": "Merlin"
+  },
+  {
+    "index": 140,
+    "class_id": 500,
+    "name": "Prairie Falcon"
+  },
+  {
+    "index": 141,
+    "class_id": 501,
+    "name": "American Coot"
+  },
+  {
+    "index": 142,
+    "class_id": 502,
+    "name": "Sandhill Crane"
+  },
+  {
+    "index": 143,
+    "class_id": 503,
+    "name": "Semipalmated Plover"
+  },
+  {
+    "index": 144,
+    "class_id": 504,
+    "name": "Killdeer"
+  },
+  {
+    "index": 145,
+    "class_id": 505,
+    "name": "American Oystercatcher"
+  },
+  {
+    "index": 146,
+    "class_id": 506,
+    "name": "Black Oystercatcher"
+  },
+  {
+    "index": 147,
+    "class_id": 507,
+    "name": "Black-necked Stilt"
+  },
+  {
+    "index": 148,
+    "class_id": 508,
+    "name": "American Avocet"
+  },
+  {
+    "index": 149,
+    "class_id": 509,
+    "name": "Solitary Sandpiper"
+  },
+  {
+    "index": 150,
+    "class_id": 510,
+    "name": "Greater Yellowlegs"
+  },
+  {
+    "index": 151,
+    "class_id": 511,
+    "name": "Willet"
+  },
+  {
+    "index": 152,
+    "class_id": 512,
+    "name": "Lesser Yellowlegs"
+  },
+  {
+    "index": 153,
+    "class_id": 513,
+    "name": "Whimbrel"
+  },
+  {
+    "index": 154,
+    "class_id": 514,
+    "name": "Long-billed Curlew"
+  },
+  {
+    "index": 155,
+    "class_id": 515,
+    "name": "Marbled Godwit"
+  },
+  {
+    "index": 156,
+    "class_id": 516,
+    "name": "Ruddy Turnstone"
+  },
+  {
+    "index": 157,
+    "class_id": 517,
+    "name": "Black Turnstone"
+  },
+  {
+    "index": 158,
+    "class_id": 518,
+    "name": "Surfbird"
+  },
+  {
+    "index": 159,
+    "class_id": 519,
+    "name": "Semipalmated Sandpiper"
+  },
+  {
+    "index": 160,
+    "class_id": 520,
+    "name": "Western Sandpiper"
+  },
+  {
+    "index": 161,
+    "class_id": 521,
+    "name": "Least Sandpiper"
+  },
+  {
+    "index": 162,
+    "class_id": 522,
+    "name": "Short-billed Dowitcher"
+  },
+  {
+    "index": 163,
+    "class_id": 523,
+    "name": "Wilson's Snipe"
+  },
+  {
+    "index": 164,
+    "class_id": 524,
+    "name": "American Woodcock"
+  },
+  {
+    "index": 165,
+    "class_id": 525,
+    "name": "Rock Pigeon"
+  },
+  {
+    "index": 166,
+    "class_id": 526,
+    "name": "Band-tailed Pigeon"
+  },
+  {
+    "index": 167,
+    "class_id": 527,
+    "name": "Eurasian Collared-Dove"
+  },
+  {
+    "index": 168,
+    "class_id": 528,
+    "name": "White-winged Dove"
+  },
+  {
+    "index": 169,
+    "class_id": 529,
+    "name": "Mourning Dove"
+  },
+  {
+    "index": 170,
+    "class_id": 530,
+    "name": "Inca Dove"
+  },
+  {
+    "index": 171,
+    "class_id": 531,
+    "name": "Common Ground-Dove"
+  },
+  {
+    "index": 172,
+    "class_id": 532,
+    "name": "Monk Parakeet"
+  },
+  {
+    "index": 173,
+    "class_id": 533,
+    "name": "Yellow-billed Cuckoo"
+  },
+  {
+    "index": 174,
+    "class_id": 534,
+    "name": "Black-billed Cuckoo"
+  },
+  {
+    "index": 175,
+    "class_id": 535,
+    "name": "Greater Roadrunner"
+  },
+  {
+    "index": 176,
+    "class_id": 536,
+    "name": "Barn Owl"
+  },
+  {
+    "index": 177,
+    "class_id": 537,
+    "name": "Western Screech-Owl"
+  },
+  {
+    "index": 178,
+    "class_id": 538,
+    "name": "Eastern Screech-Owl"
+  },
+  {
+    "index": 179,
+    "class_id": 539,
+    "name": "Great Horned Owl"
+  },
+  {
+    "index": 180,
+    "class_id": 540,
+    "name": "Snowy Owl"
+  },
+  {
+    "index": 181,
+    "class_id": 541,
+    "name": "Northern Pygmy-Owl"
+  },
+  {
+    "index": 182,
+    "class_id": 542,
+    "name": "Burrowing Owl"
+  },
+  {
+    "index": 183,
+    "class_id": 543,
+    "name": "Barred Owl"
+  },
+  {
+    "index": 184,
+    "class_id": 544,
+    "name": "Northern Saw-whet Owl"
+  },
+  {
+    "index": 185,
+    "class_id": 545,
+    "name": "Common Nighthawk"
+  },
+  {
+    "index": 186,
+    "class_id": 546,
+    "name": "Chimney Swift"
+  },
+  {
+    "index": 187,
+    "class_id": 547,
+    "name": "Vaux's Swift"
+  },
+  {
+    "index": 188,
+    "class_id": 548,
+    "name": "White-throated Swift"
+  },
+  {
+    "index": 189,
+    "class_id": 549,
+    "name": "Belted Kingfisher"
+  },
+  {
+    "index": 190,
+    "class_id": 550,
+    "name": "Acorn Woodpecker"
+  },
+  {
+    "index": 191,
+    "class_id": 551,
+    "name": "Gila Woodpecker"
+  },
+  {
+    "index": 192,
+    "class_id": 552,
+    "name": "Golden-fronted Woodpecker"
+  },
+  {
+    "index": 193,
+    "class_id": 553,
+    "name": "Red-bellied Woodpecker"
+  },
+  {
+    "index": 194,
+    "class_id": 554,
+    "name": "Yellow-bellied Sapsucker"
+  },
+  {
+    "index": 195,
+    "class_id": 555,
+    "name": "Red-naped Sapsucker"
+  },
+  {
+    "index": 196,
+    "class_id": 556,
+    "name": "Red-breasted Sapsucker"
+  },
+  {
+    "index": 197,
+    "class_id": 557,
+    "name": "Ladder-backed Woodpecker"
+  },
+  {
+    "index": 198,
+    "class_id": 558,
+    "name": "Nuttall's Woodpecker"
+  },
+  {
+    "index": 199,
+    "class_id": 559,
+    "name": "Downy Woodpecker"
+  },
+  {
+    "index": 200,
+    "class_id": 560,
+    "name": "Hairy Woodpecker"
+  },
+  {
+    "index": 201,
+    "class_id": 561,
+    "name": "Pileated Woodpecker"
+  },
+  {
+    "index": 202,
+    "class_id": 599,
+    "name": "Black Guillemot (Nonbreeding, juvenile)"
+  },
+  {
+    "index": 203,
+    "class_id": 600,
+    "name": "Pigeon Guillemot (Nonbreeding, juvenile)"
+  },
+  {
+    "index": 204,
+    "class_id": 601,
+    "name": "Black-legged Kittiwake (Immature)"
+  },
+  {
+    "index": 205,
+    "class_id": 602,
+    "name": "Laughing Gull (Nonbreeding/Immature)"
+  },
+  {
+    "index": 206,
+    "class_id": 603,
+    "name": "Heermann's Gull (Immature)"
+  },
+  {
+    "index": 207,
+    "class_id": 604,
+    "name": "Ring-billed Gull (Immature)"
+  },
+  {
+    "index": 208,
+    "class_id": 605,
+    "name": "Western Gull (Immature)"
+  },
+  {
+    "index": 209,
+    "class_id": 606,
+    "name": "California Gull (Immature)"
+  },
+  {
+    "index": 210,
+    "class_id": 607,
+    "name": "Herring Gull (Immature)"
+  },
+  {
+    "index": 211,
+    "class_id": 608,
+    "name": "Glaucous-winged Gull (Immature)"
+  },
+  {
+    "index": 212,
+    "class_id": 609,
+    "name": "Great Black-backed Gull (Immature)"
+  },
+  {
+    "index": 213,
+    "class_id": 610,
+    "name": "Black-bellied Whistling-Duck"
+  },
+  {
+    "index": 214,
+    "class_id": 611,
+    "name": "Snow Goose (Blue morph)"
+  },
+  {
+    "index": 215,
+    "class_id": 612,
+    "name": "Ross's Goose"
+  },
+  {
+    "index": 216,
+    "class_id": 613,
+    "name": "Wood Duck (Female/Eclipse male)"
+  },
+  {
+    "index": 217,
+    "class_id": 614,
+    "name": "Gadwall (Female/Eclipse male)"
+  },
+  {
+    "index": 218,
+    "class_id": 615,
+    "name": "American Wigeon (Female/Eclipse male)"
+  },
+  {
+    "index": 219,
+    "class_id": 616,
+    "name": "Mallard (Female/Eclipse male)"
+  },
+  {
+    "index": 220,
+    "class_id": 617,
+    "name": "Blue-winged Teal  (Female/juvenile)"
+  },
+  {
+    "index": 221,
+    "class_id": 618,
+    "name": "Cinnamon Teal (Female/juvenile)"
+  },
+  {
+    "index": 222,
+    "class_id": 619,
+    "name": "Northern Shoveler (Female/Eclipse male)"
+  },
+  {
+    "index": 223,
+    "class_id": 620,
+    "name": "Northern Pintail (Female/Eclipse male)"
+  },
+  {
+    "index": 224,
+    "class_id": 621,
+    "name": "Green-winged Teal  (Female/juvenile)"
+  },
+  {
+    "index": 225,
+    "class_id": 622,
+    "name": "Canvasback (Female/Eclipse male)"
+  },
+  {
+    "index": 226,
+    "class_id": 623,
+    "name": "Redhead (Female/Eclipse male)"
+  },
+  {
+    "index": 227,
+    "class_id": 624,
+    "name": "Ring-necked Duck (Female/Eclipse male)"
+  },
+  {
+    "index": 228,
+    "class_id": 625,
+    "name": "Greater Scaup (Female/Eclipse male)"
+  },
+  {
+    "index": 229,
+    "class_id": 626,
+    "name": "Lesser Scaup (Female/Eclipse male)"
+  },
+  {
+    "index": 230,
+    "class_id": 627,
+    "name": "Harlequin Duck (Female/juvenile)"
+  },
+  {
+    "index": 231,
+    "class_id": 628,
+    "name": "Surf Scoter (Female/immature)"
+  },
+  {
+    "index": 232,
+    "class_id": 629,
+    "name": "White-winged Scoter (Female/juvenile)"
+  },
+  {
+    "index": 233,
+    "class_id": 630,
+    "name": "Black Scoter (Female/juvenile)"
+  },
+  {
+    "index": 234,
+    "class_id": 631,
+    "name": "Bufflehead (Female/immature male)"
+  },
+  {
+    "index": 235,
+    "class_id": 632,
+    "name": "Common Goldeneye (Female/Eclipse male)"
+  },
+  {
+    "index": 236,
+    "class_id": 633,
+    "name": "Barrow's Goldeneye (Female/Eclipse male)"
+  },
+  {
+    "index": 237,
+    "class_id": 634,
+    "name": "Hooded Merganser (Female/immature male)"
+  },
+  {
+    "index": 238,
+    "class_id": 635,
+    "name": "Common Merganser (Female/immature male)"
+  },
+  {
+    "index": 239,
+    "class_id": 636,
+    "name": "Red-breasted Merganser (Female/immature male)"
+  },
+  {
+    "index": 240,
+    "class_id": 637,
+    "name": "California Quail (Female/juvenile)"
+  },
+  {
+    "index": 241,
+    "class_id": 638,
+    "name": "Gambel's Quail (Female/juvenile)"
+  },
+  {
+    "index": 242,
+    "class_id": 639,
+    "name": "Ring-necked Pheasant (Female/juvenile)"
+  },
+  {
+    "index": 243,
+    "class_id": 640,
+    "name": "Red-throated Loon (Nonbreeding/juvenile)"
+  },
+  {
+    "index": 244,
+    "class_id": 641,
+    "name": "Pacific Loon (Nonbreeding/juvenile)"
+  },
+  {
+    "index": 245,
+    "class_id": 642,
+    "name": "Common Loon (Nonbreeding/juvenile)"
+  },
+  {
+    "index": 246,
+    "class_id": 643,
+    "name": "Horned Grebe (Nonbreeding/juvenile)"
+  },
+  {
+    "index": 247,
+    "class_id": 644,
+    "name": "Red-necked Grebe (Nonbreeding/juvenile)"
+  },
+  {
+    "index": 248,
+    "class_id": 645,
+    "name": "Eared Grebe (Nonbreeding/juvenile)"
+  },
+  {
+    "index": 249,
+    "class_id": 646,
+    "name": "Northern Gannet (Immature/Juvenile)"
+  },
+  {
+    "index": 250,
+    "class_id": 647,
+    "name": "Double-crested Cormorant (Adult)"
+  },
+  {
+    "index": 251,
+    "class_id": 648,
+    "name": "Great Cormorant (Immature)"
+  },
+  {
+    "index": 252,
+    "class_id": 649,
+    "name": "Little Blue Heron (Immature)"
+  },
+  {
+    "index": 253,
+    "class_id": 650,
+    "name": "Reddish Egret (White morph)"
+  },
+  {
+    "index": 254,
+    "class_id": 651,
+    "name": "Black-crowned Night-Heron (Immature)"
+  },
+  {
+    "index": 255,
+    "class_id": 652,
+    "name": "Yellow-crowned Night-Heron (Immature)"
+  },
+  {
+    "index": 256,
+    "class_id": 653,
+    "name": "White Ibis (Immature)"
+  },
+  {
+    "index": 257,
+    "class_id": 654,
+    "name": "Bald Eagle (Immature, juvenile)"
+  },
+  {
+    "index": 258,
+    "class_id": 655,
+    "name": "Northern Harrier (Female, immature)"
+  },
+  {
+    "index": 259,
+    "class_id": 656,
+    "name": "Sharp-shinned Hawk (Immature)"
+  },
+  {
+    "index": 260,
+    "class_id": 657,
+    "name": "Cooper's Hawk (Immature)"
+  },
+  {
+    "index": 261,
+    "class_id": 658,
+    "name": "Red-shouldered Hawk (Immature)"
+  },
+  {
+    "index": 262,
+    "class_id": 659,
+    "name": "Broad-winged Hawk (Immature)"
+  },
+  {
+    "index": 263,
+    "class_id": 660,
+    "name": "Rough-legged Hawk (Light morph)"
+  },
+  {
+    "index": 264,
+    "class_id": 661,
+    "name": "Golden Eagle (Immature)"
+  },
+  {
+    "index": 265,
+    "class_id": 662,
+    "name": "American Kestrel (Female, immature)"
+  },
+  {
+    "index": 266,
+    "class_id": 663,
+    "name": "Peregrine Falcon (Immature)"
+  },
+  {
+    "index": 267,
+    "class_id": 664,
+    "name": "Purple Gallinule (Immature)"
+  },
+  {
+    "index": 268,
+    "class_id": 665,
+    "name": "Common Gallinule (Immature)"
+  },
+  {
+    "index": 269,
+    "class_id": 666,
+    "name": "Black-bellied Plover (Nonbreeding/juvenile)"
+  },
+  {
+    "index": 270,
+    "class_id": 667,
+    "name": "Spotted Sandpiper (Nonbreeding/juvenile)"
+  },
+  {
+    "index": 271,
+    "class_id": 668,
+    "name": "Sanderling (Nonbreeding/juvenile)"
+  },
+  {
+    "index": 272,
+    "class_id": 669,
+    "name": "Dunlin (Nonbreeding/juvenile)"
+  },
+  {
+    "index": 273,
+    "class_id": 670,
+    "name": "Wilson's Phalarope (Nonbreeding, juvenile)"
+  },
+  {
+    "index": 274,
+    "class_id": 671,
+    "name": "Broad-billed Hummingbird (Female, immature)"
+  },
+  {
+    "index": 275,
+    "class_id": 672,
+    "name": "Ruby-throated Hummingbird (Female, immature)"
+  },
+  {
+    "index": 276,
+    "class_id": 673,
+    "name": "Black-chinned Hummingbird (Female, immature)"
+  },
+  {
+    "index": 277,
+    "class_id": 674,
+    "name": "Anna's Hummingbird (Female, immature)"
+  },
+  {
+    "index": 278,
+    "class_id": 675,
+    "name": "Costa's Hummingbird (Female, immature)"
+  },
+  {
+    "index": 279,
+    "class_id": 676,
+    "name": "Calliope Hummingbird (Female, immature)"
+  },
+  {
+    "index": 280,
+    "class_id": 677,
+    "name": "Broad-tailed Hummingbird (Female, immature)"
+  },
+  {
+    "index": 281,
+    "class_id": 678,
+    "name": "Rufous Hummingbird (Female, immature)"
+  },
+  {
+    "index": 282,
+    "class_id": 679,
+    "name": "Allen's Hummingbird (Female, immature)"
+  },
+  {
+    "index": 283,
+    "class_id": 680,
+    "name": "Red-headed Woodpecker (Immature)"
+  },
+  {
+    "index": 284,
+    "class_id": 681,
+    "name": "Northern Flicker (Red-shafted)"
+  },
+  {
+    "index": 285,
+    "class_id": 696,
+    "name": "Common Eider (Immature/Eclipse male)"
+  },
+  {
+    "index": 286,
+    "class_id": 697,
+    "name": "Long-tailed Duck (Female/juvenile)"
+  },
+  {
+    "index": 287,
+    "class_id": 698,
+    "name": "Ruddy Duck (Female/juvenile)"
+  },
+  {
+    "index": 288,
+    "class_id": 699,
+    "name": "Swainson's Hawk (Immature)"
+  },
+  {
+    "index": 289,
+    "class_id": 700,
+    "name": "Red-tailed Hawk (Light morph immature)"
+  },
+  {
+    "index": 290,
+    "class_id": 746,
+    "name": "Dark-eyed Junco (Slate-colored)"
+  },
+  {
+    "index": 291,
+    "class_id": 747,
+    "name": "Yellow-rumped Warbler (Breeding Myrtle)"
+  },
+  {
+    "index": 292,
+    "class_id": 748,
+    "name": "European Starling (Breeding Adult)"
+  },
+  {
+    "index": 293,
+    "class_id": 749,
+    "name": "Fox Sparrow (Red)"
+  },
+  {
+    "index": 294,
+    "class_id": 750,
+    "name": "Summer Tanager (Adult Male)"
+  },
+  {
+    "index": 295,
+    "class_id": 751,
+    "name": "Orchard Oriole (Adult Male)"
+  },
+  {
+    "index": 296,
+    "class_id": 752,
+    "name": "Purple Martin (Adult male)"
+  },
+  {
+    "index": 297,
+    "class_id": 753,
+    "name": "American Robin (Adult)"
+  },
+  {
+    "index": 298,
+    "class_id": 754,
+    "name": "Phainopepla (Female/juvenile)"
+  },
+  {
+    "index": 299,
+    "class_id": 755,
+    "name": "Snow Bunting (Breeding adult)"
+  },
+  {
+    "index": 300,
+    "class_id": 756,
+    "name": "Common Yellowthroat (Adult Male)"
+  },
+  {
+    "index": 301,
+    "class_id": 757,
+    "name": "American Redstart (Adult Male)"
+  },
+  {
+    "index": 302,
+    "class_id": 758,
+    "name": "Magnolia Warbler (Breeding male)"
+  },
+  {
+    "index": 303,
+    "class_id": 759,
+    "name": "Bay-breasted Warbler (Breeding male)"
+  },
+  {
+    "index": 304,
+    "class_id": 760,
+    "name": "Chestnut-sided Warbler (Breeding male)"
+  },
+  {
+    "index": 305,
+    "class_id": 761,
+    "name": "Blackpoll Warbler (Breeding male)"
+  },
+  {
+    "index": 306,
+    "class_id": 762,
+    "name": "Black-throated Blue Warbler (Adult Male)"
+  },
+  {
+    "index": 307,
+    "class_id": 763,
+    "name": "Lark Bunting (Breeding male)"
+  },
+  {
+    "index": 308,
+    "class_id": 764,
+    "name": "White-throated Sparrow (White-striped)"
+  },
+  {
+    "index": 309,
+    "class_id": 765,
+    "name": "Harris's Sparrow (Adult)"
+  },
+  {
+    "index": 310,
+    "class_id": 766,
+    "name": "White-crowned Sparrow (Adult)"
+  },
+  {
+    "index": 311,
+    "class_id": 767,
+    "name": "Golden-crowned Sparrow (Adult)"
+  },
+  {
+    "index": 312,
+    "class_id": 768,
+    "name": "Dark-eyed Junco (Oregon)"
+  },
+  {
+    "index": 313,
+    "class_id": 769,
+    "name": "Chipping Sparrow (Breeding)"
+  },
+  {
+    "index": 314,
+    "class_id": 770,
+    "name": "Scarlet Tanager (Breeding Male)"
+  },
+  {
+    "index": 315,
+    "class_id": 771,
+    "name": "Western Tanager (Breeding Male)"
+  },
+  {
+    "index": 316,
+    "class_id": 772,
+    "name": "Northern Cardinal (Adult Male)"
+  },
+  {
+    "index": 317,
+    "class_id": 773,
+    "name": "Rose-breasted Grosbeak (Adult Male)"
+  },
+  {
+    "index": 318,
+    "class_id": 774,
+    "name": "Black-headed Grosbeak (Adult Male)"
+  },
+  {
+    "index": 319,
+    "class_id": 775,
+    "name": "Blue Grosbeak (Adult Male)"
+  },
+  {
+    "index": 320,
+    "class_id": 776,
+    "name": "Lazuli Bunting (Adult Male)"
+  },
+  {
+    "index": 321,
+    "class_id": 777,
+    "name": "Indigo Bunting (Adult Male)"
+  },
+  {
+    "index": 322,
+    "class_id": 778,
+    "name": "Painted Bunting (Adult Male)"
+  },
+  {
+    "index": 323,
+    "class_id": 779,
+    "name": "Bobolink (Breeding male)"
+  },
+  {
+    "index": 324,
+    "class_id": 780,
+    "name": "Red-winged Blackbird (Male)"
+  },
+  {
+    "index": 325,
+    "class_id": 781,
+    "name": "Yellow-headed Blackbird (Adult Male)"
+  },
+  {
+    "index": 326,
+    "class_id": 782,
+    "name": "Brewer's Blackbird (Female/Juvenile)"
+  },
+  {
+    "index": 327,
+    "class_id": 783,
+    "name": "Brown-headed Cowbird (Male)"
+  },
+  {
+    "index": 328,
+    "class_id": 784,
+    "name": "Hooded Oriole (Adult male)"
+  },
+  {
+    "index": 329,
+    "class_id": 785,
+    "name": "Bullock's Oriole (Adult male)"
+  },
+  {
+    "index": 330,
+    "class_id": 786,
+    "name": "Baltimore Oriole (Adult male)"
+  },
+  {
+    "index": 331,
+    "class_id": 787,
+    "name": "Pine Grosbeak (Adult Male)"
+  },
+  {
+    "index": 332,
+    "class_id": 788,
+    "name": "Purple Finch (Adult Male)"
+  },
+  {
+    "index": 333,
+    "class_id": 789,
+    "name": "Cassin's Finch (Adult Male)"
+  },
+  {
+    "index": 334,
+    "class_id": 790,
+    "name": "House Finch (Adult Male)"
+  },
+  {
+    "index": 335,
+    "class_id": 791,
+    "name": "Red Crossbill (Adult Male)"
+  },
+  {
+    "index": 336,
+    "class_id": 792,
+    "name": "White-winged Crossbill (Adult Male)"
+  },
+  {
+    "index": 337,
+    "class_id": 793,
+    "name": "Lesser Goldfinch (Adult Male)"
+  },
+  {
+    "index": 338,
+    "class_id": 794,
+    "name": "American Goldfinch (Breeding Male)"
+  },
+  {
+    "index": 339,
+    "class_id": 795,
+    "name": "Evening Grosbeak (Adult Male)"
+  },
+  {
+    "index": 340,
+    "class_id": 796,
+    "name": "House Sparrow (Male)"
+  },
+  {
+    "index": 341,
+    "class_id": 797,
+    "name": "Vermilion Flycatcher (Adult male)"
+  },
+  {
+    "index": 342,
+    "class_id": 798,
+    "name": "Yellow-rumped Warbler (Winter/juvenile Myrtle)"
+  },
+  {
+    "index": 343,
+    "class_id": 799,
+    "name": "Northwestern Crow"
+  },
+  {
+    "index": 344,
+    "class_id": 800,
+    "name": "Fish Crow"
+  },
+  {
+    "index": 345,
+    "class_id": 801,
+    "name": "Chihuahuan Raven"
+  },
+  {
+    "index": 346,
+    "class_id": 802,
+    "name": "Common Raven"
+  },
+  {
+    "index": 347,
+    "class_id": 803,
+    "name": "Horned Lark"
+  },
+  {
+    "index": 348,
+    "class_id": 804,
+    "name": "Tree Swallow"
+  },
+  {
+    "index": 349,
+    "class_id": 805,
+    "name": "Violet-green Swallow"
+  },
+  {
+    "index": 350,
+    "class_id": 806,
+    "name": "Northern Rough-winged Swallow"
+  },
+  {
+    "index": 351,
+    "class_id": 807,
+    "name": "Bank Swallow"
+  },
+  {
+    "index": 352,
+    "class_id": 808,
+    "name": "Cliff Swallow"
+  },
+  {
+    "index": 353,
+    "class_id": 809,
+    "name": "Cave Swallow"
+  },
+  {
+    "index": 354,
+    "class_id": 810,
+    "name": "Barn Swallow"
+  },
+  {
+    "index": 355,
+    "class_id": 811,
+    "name": "Carolina Chickadee"
+  },
+  {
+    "index": 356,
+    "class_id": 812,
+    "name": "Black-capped Chickadee"
+  },
+  {
+    "index": 357,
+    "class_id": 813,
+    "name": "Mountain Chickadee"
+  },
+  {
+    "index": 358,
+    "class_id": 814,
+    "name": "Chestnut-backed Chickadee"
+  },
+  {
+    "index": 359,
+    "class_id": 815,
+    "name": "Boreal Chickadee"
+  },
+  {
+    "index": 360,
+    "class_id": 816,
+    "name": "Bridled Titmouse"
+  },
+  {
+    "index": 361,
+    "class_id": 817,
+    "name": "Oak Titmouse"
+  },
+  {
+    "index": 362,
+    "class_id": 818,
+    "name": "Juniper Titmouse"
+  },
+  {
+    "index": 363,
+    "class_id": 819,
+    "name": "Tufted Titmouse"
+  },
+  {
+    "index": 364,
+    "class_id": 820,
+    "name": "Black-crested Titmouse"
+  },
+  {
+    "index": 365,
+    "class_id": 821,
+    "name": "Verdin"
+  },
+  {
+    "index": 366,
+    "class_id": 822,
+    "name": "Bushtit"
+  },
+  {
+    "index": 367,
+    "class_id": 823,
+    "name": "Red-breasted Nuthatch"
+  },
+  {
+    "index": 368,
+    "class_id": 824,
+    "name": "White-breasted Nuthatch"
+  },
+  {
+    "index": 369,
+    "class_id": 825,
+    "name": "Pygmy Nuthatch"
+  },
+  {
+    "index": 370,
+    "class_id": 826,
+    "name": "Brown-headed Nuthatch"
+  },
+  {
+    "index": 371,
+    "class_id": 827,
+    "name": "Brown Creeper"
+  },
+  {
+    "index": 372,
+    "class_id": 828,
+    "name": "Cactus Wren"
+  },
+  {
+    "index": 373,
+    "class_id": 829,
+    "name": "Canyon Wren"
+  },
+  {
+    "index": 374,
+    "class_id": 830,
+    "name": "Carolina Wren"
+  },
+  {
+    "index": 375,
+    "class_id": 831,
+    "name": "Bewick's Wren"
+  },
+  {
+    "index": 376,
+    "class_id": 832,
+    "name": "House Wren"
+  },
+  {
+    "index": 377,
+    "class_id": 833,
+    "name": "Pacific Wren"
+  },
+  {
+    "index": 378,
+    "class_id": 834,
+    "name": "Winter Wren"
+  },
+  {
+    "index": 379,
+    "class_id": 835,
+    "name": "Marsh Wren"
+  },
+  {
+    "index": 380,
+    "class_id": 836,
+    "name": "Blue-gray Gnatcatcher"
+  },
+  {
+    "index": 381,
+    "class_id": 837,
+    "name": "Black-tailed Gnatcatcher"
+  },
+  {
+    "index": 382,
+    "class_id": 838,
+    "name": "American Dipper"
+  },
+  {
+    "index": 383,
+    "class_id": 839,
+    "name": "Golden-crowned Kinglet"
+  },
+  {
+    "index": 384,
+    "class_id": 840,
+    "name": "Ruby-crowned Kinglet"
+  },
+  {
+    "index": 385,
+    "class_id": 841,
+    "name": "Wrentit"
+  },
+  {
+    "index": 386,
+    "class_id": 842,
+    "name": "Eastern Bluebird"
+  },
+  {
+    "index": 387,
+    "class_id": 843,
+    "name": "Western Bluebird"
+  },
+  {
+    "index": 388,
+    "class_id": 844,
+    "name": "Mountain Bluebird"
+  },
+  {
+    "index": 389,
+    "class_id": 845,
+    "name": "Townsend's Solitaire"
+  },
+  {
+    "index": 390,
+    "class_id": 846,
+    "name": "Veery"
+  },
+  {
+    "index": 391,
+    "class_id": 847,
+    "name": "Swainson's Thrush"
+  },
+  {
+    "index": 392,
+    "class_id": 848,
+    "name": "Hermit Thrush"
+  },
+  {
+    "index": 393,
+    "class_id": 849,
+    "name": "Wood Thrush"
+  },
+  {
+    "index": 394,
+    "class_id": 850,
+    "name": "Varied Thrush"
+  },
+  {
+    "index": 395,
+    "class_id": 851,
+    "name": "Gray Catbird"
+  },
+  {
+    "index": 396,
+    "class_id": 852,
+    "name": "Northern Mockingbird"
+  },
+  {
+    "index": 397,
+    "class_id": 853,
+    "name": "Brown Thrasher"
+  },
+  {
+    "index": 398,
+    "class_id": 854,
+    "name": "Curve-billed Thrasher"
+  },
+  {
+    "index": 399,
+    "class_id": 855,
+    "name": "California Thrasher"
+  },
+  {
+    "index": 400,
+    "class_id": 856,
+    "name": "European Starling (Nonbreeding Adult)"
+  },
+  {
+    "index": 401,
+    "class_id": 857,
+    "name": "American Pipit"
+  },
+  {
+    "index": 402,
+    "class_id": 858,
+    "name": "Bohemian Waxwing"
+  },
+  {
+    "index": 403,
+    "class_id": 859,
+    "name": "Cedar Waxwing"
+  },
+  {
+    "index": 404,
+    "class_id": 860,
+    "name": "Ovenbird"
+  },
+  {
+    "index": 405,
+    "class_id": 861,
+    "name": "Louisiana Waterthrush"
+  },
+  {
+    "index": 406,
+    "class_id": 862,
+    "name": "Northern Waterthrush"
+  },
+  {
+    "index": 407,
+    "class_id": 863,
+    "name": "Blue-winged Warbler"
+  },
+  {
+    "index": 408,
+    "class_id": 864,
+    "name": "Black-and-white Warbler"
+  },
+  {
+    "index": 409,
+    "class_id": 865,
+    "name": "Prothonotary Warbler"
+  },
+  {
+    "index": 410,
+    "class_id": 866,
+    "name": "Tennessee Warbler"
+  },
+  {
+    "index": 411,
+    "class_id": 867,
+    "name": "Orange-crowned Warbler"
+  },
+  {
+    "index": 412,
+    "class_id": 868,
+    "name": "Nashville Warbler"
+  },
+  {
+    "index": 413,
+    "class_id": 869,
+    "name": "MacGillivray's Warbler"
+  },
+  {
+    "index": 414,
+    "class_id": 870,
+    "name": "Mourning Warbler"
+  },
+  {
+    "index": 415,
+    "class_id": 871,
+    "name": "Hooded Warbler"
+  },
+  {
+    "index": 416,
+    "class_id": 872,
+    "name": "Cape May Warbler"
+  },
+  {
+    "index": 417,
+    "class_id": 873,
+    "name": "Northern Parula"
+  },
+  {
+    "index": 418,
+    "class_id": 874,
+    "name": "Blackburnian Warbler"
+  },
+  {
+    "index": 419,
+    "class_id": 875,
+    "name": "Yellow Warbler"
+  },
+  {
+    "index": 420,
+    "class_id": 876,
+    "name": "Palm Warbler"
+  },
+  {
+    "index": 421,
+    "class_id": 877,
+    "name": "Pine Warbler"
+  },
+  {
+    "index": 422,
+    "class_id": 878,
+    "name": "Yellow-throated Warbler"
+  },
+  {
+    "index": 423,
+    "class_id": 879,
+    "name": "Prairie Warbler"
+  },
+  {
+    "index": 424,
+    "class_id": 880,
+    "name": "Black-throated Gray Warbler"
+  },
+  {
+    "index": 425,
+    "class_id": 881,
+    "name": "Townsend's Warbler"
+  },
+  {
+    "index": 426,
+    "class_id": 882,
+    "name": "Hermit Warbler"
+  },
+  {
+    "index": 427,
+    "class_id": 883,
+    "name": "Black-throated Green Warbler"
+  },
+  {
+    "index": 428,
+    "class_id": 884,
+    "name": "Canada Warbler"
+  },
+  {
+    "index": 429,
+    "class_id": 885,
+    "name": "Wilson's Warbler"
+  },
+  {
+    "index": 430,
+    "class_id": 886,
+    "name": "Yellow-breasted Chat"
+  },
+  {
+    "index": 431,
+    "class_id": 887,
+    "name": "Green-tailed Towhee"
+  },
+  {
+    "index": 432,
+    "class_id": 888,
+    "name": "Spotted Towhee"
+  },
+  {
+    "index": 433,
+    "class_id": 889,
+    "name": "Eastern Towhee"
+  },
+  {
+    "index": 434,
+    "class_id": 890,
+    "name": "Rufous-crowned Sparrow"
+  },
+  {
+    "index": 435,
+    "class_id": 891,
+    "name": "Canyon Towhee"
+  },
+  {
+    "index": 436,
+    "class_id": 892,
+    "name": "California Towhee"
+  },
+  {
+    "index": 437,
+    "class_id": 893,
+    "name": "Abert's Towhee"
+  },
+  {
+    "index": 438,
+    "class_id": 894,
+    "name": "American Tree Sparrow"
+  },
+  {
+    "index": 439,
+    "class_id": 895,
+    "name": "Clay-colored Sparrow"
+  },
+  {
+    "index": 440,
+    "class_id": 896,
+    "name": "Brewer's Sparrow"
+  },
+  {
+    "index": 441,
+    "class_id": 897,
+    "name": "Field Sparrow"
+  },
+  {
+    "index": 442,
+    "class_id": 898,
+    "name": "Vesper Sparrow"
+  },
+  {
+    "index": 443,
+    "class_id": 899,
+    "name": "Lark Sparrow"
+  },
+  {
+    "index": 444,
+    "class_id": 900,
+    "name": "Savannah Sparrow"
+  },
+  {
+    "index": 445,
+    "class_id": 901,
+    "name": "Fox Sparrow (Sooty)"
+  },
+  {
+    "index": 446,
+    "class_id": 902,
+    "name": "Song Sparrow"
+  },
+  {
+    "index": 447,
+    "class_id": 903,
+    "name": "Lincoln's Sparrow"
+  },
+  {
+    "index": 448,
+    "class_id": 904,
+    "name": "Swamp Sparrow"
+  },
+  {
+    "index": 449,
+    "class_id": 905,
+    "name": "Dark-eyed Junco (Pink-sided)"
+  },
+  {
+    "index": 450,
+    "class_id": 906,
+    "name": "Summer Tanager (Female)"
+  },
+  {
+    "index": 451,
+    "class_id": 907,
+    "name": "Pyrrhuloxia"
+  },
+  {
+    "index": 452,
+    "class_id": 908,
+    "name": "Dickcissel"
+  },
+  {
+    "index": 453,
+    "class_id": 909,
+    "name": "Eastern Meadowlark"
+  },
+  {
+    "index": 454,
+    "class_id": 910,
+    "name": "Western Meadowlark"
+  },
+  {
+    "index": 455,
+    "class_id": 911,
+    "name": "Rusty Blackbird"
+  },
+  {
+    "index": 456,
+    "class_id": 912,
+    "name": "Common Grackle"
+  },
+  {
+    "index": 457,
+    "class_id": 913,
+    "name": "Boat-tailed Grackle"
+  },
+  {
+    "index": 458,
+    "class_id": 914,
+    "name": "Great-tailed Grackle"
+  },
+  {
+    "index": 459,
+    "class_id": 915,
+    "name": "Bronzed Cowbird"
+  },
+  {
+    "index": 460,
+    "class_id": 916,
+    "name": "Orchard Oriole (Immature Male)"
+  },
+  {
+    "index": 461,
+    "class_id": 917,
+    "name": "Gray-crowned Rosy-Finch"
+  },
+  {
+    "index": 462,
+    "class_id": 918,
+    "name": "Black Rosy-Finch"
+  },
+  {
+    "index": 463,
+    "class_id": 919,
+    "name": "Brown-capped Rosy-Finch"
+  },
+  {
+    "index": 464,
+    "class_id": 920,
+    "name": "Common Redpoll"
+  },
+  {
+    "index": 465,
+    "class_id": 921,
+    "name": "Hoary Redpoll"
+  },
+  {
+    "index": 466,
+    "class_id": 922,
+    "name": "Pine Siskin"
+  },
+  {
+    "index": 467,
+    "class_id": 923,
+    "name": "Western Wood-Pewee"
+  },
+  {
+    "index": 468,
+    "class_id": 924,
+    "name": "Eastern Wood-Pewee"
+  },
+  {
+    "index": 469,
+    "class_id": 925,
+    "name": "Least Flycatcher"
+  },
+  {
+    "index": 470,
+    "class_id": 926,
+    "name": "Pacific-slope Flycatcher"
+  },
+  {
+    "index": 471,
+    "class_id": 927,
+    "name": "Cordilleran Flycatcher"
+  },
+  {
+    "index": 472,
+    "class_id": 928,
+    "name": "Black Phoebe"
+  },
+  {
+    "index": 473,
+    "class_id": 929,
+    "name": "Eastern Phoebe"
+  },
+  {
+    "index": 474,
+    "class_id": 930,
+    "name": "Say's Phoebe"
+  },
+  {
+    "index": 475,
+    "class_id": 931,
+    "name": "Ash-throated Flycatcher"
+  },
+  {
+    "index": 476,
+    "class_id": 932,
+    "name": "Great Crested Flycatcher"
+  },
+  {
+    "index": 477,
+    "class_id": 933,
+    "name": "Cassin's Kingbird"
+  },
+  {
+    "index": 478,
+    "class_id": 934,
+    "name": "Western Kingbird"
+  },
+  {
+    "index": 479,
+    "class_id": 935,
+    "name": "Eastern Kingbird"
+  },
+  {
+    "index": 480,
+    "class_id": 936,
+    "name": "Scissor-tailed Flycatcher"
+  },
+  {
+    "index": 481,
+    "class_id": 937,
+    "name": "Loggerhead Shrike"
+  },
+  {
+    "index": 482,
+    "class_id": 938,
+    "name": "Northern Shrike"
+  },
+  {
+    "index": 483,
+    "class_id": 939,
+    "name": "White-eyed Vireo"
+  },
+  {
+    "index": 484,
+    "class_id": 940,
+    "name": "Bell's Vireo"
+  },
+  {
+    "index": 485,
+    "class_id": 941,
+    "name": "Yellow-throated Vireo"
+  },
+  {
+    "index": 486,
+    "class_id": 942,
+    "name": "Plumbeous Vireo"
+  },
+  {
+    "index": 487,
+    "class_id": 943,
+    "name": "Cassin's Vireo"
+  },
+  {
+    "index": 488,
+    "class_id": 944,
+    "name": "Blue-headed Vireo"
+  },
+  {
+    "index": 489,
+    "class_id": 945,
+    "name": "Hutton's Vireo"
+  },
+  {
+    "index": 490,
+    "class_id": 946,
+    "name": "Warbling Vireo"
+  },
+  {
+    "index": 491,
+    "class_id": 947,
+    "name": "Red-eyed Vireo"
+  },
+  {
+    "index": 492,
+    "class_id": 948,
+    "name": "Gray Jay"
+  },
+  {
+    "index": 493,
+    "class_id": 949,
+    "name": "Steller's Jay"
+  },
+  {
+    "index": 494,
+    "class_id": 950,
+    "name": "Blue Jay"
+  },
+  {
+    "index": 495,
+    "class_id": 951,
+    "name": "Florida Scrub-Jay"
+  },
+  {
+    "index": 496,
+    "class_id": 952,
+    "name": "Western Scrub-Jay"
+  },
+  {
+    "index": 497,
+    "class_id": 953,
+    "name": "Mexican Jay"
+  },
+  {
+    "index": 498,
+    "class_id": 954,
+    "name": "Clark's Nutcracker"
+  },
+  {
+    "index": 499,
+    "class_id": 955,
+    "name": "Black-billed Magpie"
+  },
+  {
+    "index": 500,
+    "class_id": 956,
+    "name": "Yellow-billed Magpie"
+  },
+  {
+    "index": 501,
+    "class_id": 957,
+    "name": "American Crow"
+  },
+  {
+    "index": 502,
+    "class_id": 958,
+    "name": "Yellow-rumped Warbler (Breeding Audubon's)"
+  },
+  {
+    "index": 503,
+    "class_id": 959,
+    "name": "Purple Martin (Female/juvenile)"
+  },
+  {
+    "index": 504,
+    "class_id": 960,
+    "name": "American Robin (Juvenile)"
+  },
+  {
+    "index": 505,
+    "class_id": 961,
+    "name": "Phainopepla (Male)"
+  },
+  {
+    "index": 506,
+    "class_id": 962,
+    "name": "Snow Bunting (Nonbreeding)"
+  },
+  {
+    "index": 507,
+    "class_id": 963,
+    "name": "Common Yellowthroat (Female/immature male)"
+  },
+  {
+    "index": 508,
+    "class_id": 964,
+    "name": "American Redstart (Female/juvenile)"
+  },
+  {
+    "index": 509,
+    "class_id": 965,
+    "name": "Magnolia Warbler (Female/immature male)"
+  },
+  {
+    "index": 510,
+    "class_id": 966,
+    "name": "Bay-breasted Warbler (Female, Nonbreeding male, Immature)"
+  },
+  {
+    "index": 511,
+    "class_id": 967,
+    "name": "Chestnut-sided Warbler (Female/immature male)"
+  },
+  {
+    "index": 512,
+    "class_id": 968,
+    "name": "Blackpoll Warbler (Female/juvenile)"
+  },
+  {
+    "index": 513,
+    "class_id": 969,
+    "name": "Black-throated Blue Warbler (Female/Immature male)"
+  },
+  {
+    "index": 514,
+    "class_id": 970,
+    "name": "Lark Bunting (Female/Nonbreeding male)"
+  },
+  {
+    "index": 515,
+    "class_id": 971,
+    "name": "White-throated Sparrow (Tan-striped/immature)"
+  },
+  {
+    "index": 516,
+    "class_id": 972,
+    "name": "Harris's Sparrow (Immature)"
+  },
+  {
+    "index": 517,
+    "class_id": 973,
+    "name": "White-crowned Sparrow (Immature)"
+  },
+  {
+    "index": 518,
+    "class_id": 974,
+    "name": "Golden-crowned Sparrow (Immature)"
+  },
+  {
+    "index": 519,
+    "class_id": 975,
+    "name": "Dark-eyed Junco (White-winged)"
+  },
+  {
+    "index": 520,
+    "class_id": 976,
+    "name": "Chipping Sparrow (Immature/nonbreeding adult)"
+  },
+  {
+    "index": 521,
+    "class_id": 977,
+    "name": "Scarlet Tanager (Female/Nonbreeding Male)"
+  },
+  {
+    "index": 522,
+    "class_id": 978,
+    "name": "Western Tanager (Female/Nonbreeding Male)"
+  },
+  {
+    "index": 523,
+    "class_id": 979,
+    "name": "Northern Cardinal (Female/Juvenile)"
+  },
+  {
+    "index": 524,
+    "class_id": 980,
+    "name": "Rose-breasted Grosbeak (Female/immature male)"
+  },
+  {
+    "index": 525,
+    "class_id": 981,
+    "name": "Black-headed Grosbeak (Female/immature male)"
+  },
+  {
+    "index": 526,
+    "class_id": 982,
+    "name": "Blue Grosbeak (Female/juvenile)"
+  },
+  {
+    "index": 527,
+    "class_id": 983,
+    "name": "Lazuli Bunting (Female/juvenile)"
+  },
+  {
+    "index": 528,
+    "class_id": 984,
+    "name": "Indigo Bunting (Female/juvenile)"
+  },
+  {
+    "index": 529,
+    "class_id": 985,
+    "name": "Painted Bunting (Female/juvenile)"
+  },
+  {
+    "index": 530,
+    "class_id": 986,
+    "name": "Bobolink (Female/juvenile/nonbreeding male)"
+  },
+  {
+    "index": 531,
+    "class_id": 987,
+    "name": "Red-winged Blackbird (Female/juvenile)"
+  },
+  {
+    "index": 532,
+    "class_id": 988,
+    "name": "Yellow-headed Blackbird (Female/Immature Male)"
+  },
+  {
+    "index": 533,
+    "class_id": 989,
+    "name": "Brewer's Blackbird (Male)"
+  },
+  {
+    "index": 534,
+    "class_id": 990,
+    "name": "Brown-headed Cowbird (Female/Juvenile)"
+  },
+  {
+    "index": 535,
+    "class_id": 991,
+    "name": "Hooded Oriole (Female/Immature male)"
+  },
+  {
+    "index": 536,
+    "class_id": 992,
+    "name": "Bullock's Oriole (Female/Immature male)"
+  },
+  {
+    "index": 537,
+    "class_id": 993,
+    "name": "Baltimore Oriole (Female/Immature male)"
+  },
+  {
+    "index": 538,
+    "class_id": 994,
+    "name": "Pine Grosbeak (Female/juvenile)"
+  },
+  {
+    "index": 539,
+    "class_id": 995,
+    "name": "Purple Finch (Female/immature)"
+  },
+  {
+    "index": 540,
+    "class_id": 996,
+    "name": "Cassin's Finch (Female/immature)"
+  },
+  {
+    "index": 541,
+    "class_id": 997,
+    "name": "House Finch (Female/immature)"
+  },
+  {
+    "index": 542,
+    "class_id": 998,
+    "name": "Red Crossbill (Female/juvenile)"
+  },
+  {
+    "index": 543,
+    "class_id": 999,
+    "name": "White-winged Crossbill (Female/juvenile)"
+  },
+  {
+    "index": 544,
+    "class_id": 1000,
+    "name": "Lesser Goldfinch (Female/juvenile)"
+  },
+  {
+    "index": 545,
+    "class_id": 1001,
+    "name": "American Goldfinch (Female/Nonbreeding Male)"
+  },
+  {
+    "index": 546,
+    "class_id": 1002,
+    "name": "Evening Grosbeak (Female/Juvenile)"
+  },
+  {
+    "index": 547,
+    "class_id": 1003,
+    "name": "House Sparrow (Female/Juvenile)"
+  },
+  {
+    "index": 548,
+    "class_id": 1004,
+    "name": "Vermilion Flycatcher (Female, immature)"
+  },
+  {
+    "index": 549,
+    "class_id": 1005,
+    "name": "European Starling (Juvenile)"
+  },
+  {
+    "index": 550,
+    "class_id": 1006,
+    "name": "Fox Sparrow (Thick-billed/Slate-colored)"
+  },
+  {
+    "index": 551,
+    "class_id": 1007,
+    "name": "Summer Tanager (Immature Male)"
+  },
+  {
+    "index": 552,
+    "class_id": 1008,
+    "name": "Orchard Oriole (Female/Juvenile)"
+  },
+  {
+    "index": 553,
+    "class_id": 1009,
+    "name": "Yellow-rumped Warbler (Winter/juvenile Audubon's)"
+  },
+  {
+    "index": 554,
+    "class_id": 1010,
+    "name": "Dark-eyed Junco (Red-backed/Gray-headed)"
+  }
+]
